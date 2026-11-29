@@ -905,8 +905,8 @@
       "article_id": "2026-11-17-github-copilot-app-microsoft-ignite-releases-c381f1f20c43",
       "source_url": "https://github.blog/changelog/2026-11-17-github-copilot-app-microsoft-ignite-releases",
       "capture": {
-        "snapshot_sha256": "9c765d0ce2e49b0e93f07b6269c98ae821d7424a5769cdca36c09854303ef463",
-        "observed_at": "2026-11-29T03:01:53.449Z",
+        "snapshot_sha256": "fede93685c75f84100d76e313076bff4e2d8b93afc4baa23311ccb629b3411fd",
+        "observed_at": "2026-11-29T13:19:41.922Z",
         "discovery_title": "GitHub Copilot app, Microsoft Ignite releases",
         "discovery_published_at": "2026-11-17T18:03:42.000Z"
       },
@@ -980,8 +980,8 @@
       "article_id": "2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot-467e19c06d56",
       "source_url": "https://github.blog/changelog/2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot",
       "capture": {
-        "snapshot_sha256": "86ead09fbf8572d7ed86167e71b056466a1c8429a05b4b0c429080a1a3e323c9",
-        "observed_at": "2026-11-29T03:01:55.065Z",
+        "snapshot_sha256": "bf292bb1c776410b4faf96227ec86d87e25afe16cf95ac9896c25471625cea19",
+        "observed_at": "2026-11-29T13:19:43.333Z",
         "discovery_title": "MAI Code 2 and MAI Code 2 Flash in GitHub Copilot",
         "discovery_published_at": "2026-11-17T18:01:45.000Z"
       },
@@ -1040,8 +1040,8 @@
       "article_id": "2026-11-18-connect-supabase-box-calendly-and-more-to-copilot-8e2ce054ff04",
       "source_url": "https://github.blog/changelog/2026-11-18-connect-supabase-box-calendly-and-more-to-copilot",
       "capture": {
-        "snapshot_sha256": "d977d0e07b5a7eb9e42786632462d617bcbd75a557ae305118749ed46cc0972a",
-        "observed_at": "2026-11-29T03:01:56.358Z",
+        "snapshot_sha256": "cfd79b660c99a19af9e6993bf4e4ad19c194fb7e01fff84bf7a4e37ffc76b70e",
+        "observed_at": "2026-11-29T13:19:44.185Z",
         "discovery_title": "Connect Supabase, Box, Calendly, and more to Copilot",
         "discovery_published_at": "2026-11-18T22:04:50.000Z"
       },
@@ -1055,8 +1055,8 @@
       "article_id": "2026-11-18-customize-github-copilot-for-your-team-6e93a4cc0991",
       "source_url": "https://github.blog/changelog/2026-11-18-customize-github-copilot-for-your-team",
       "capture": {
-        "snapshot_sha256": "a160e7654fc0f7e29fb538ce4980a164feef15811479caedfe0d5b0320098551",
-        "observed_at": "2026-11-29T03:01:56.989Z",
+        "snapshot_sha256": "9b3a1881e371f50059b0abceca371ccd1cfd831995bb51867531bdf67edc5a02",
+        "observed_at": "2026-11-29T13:19:44.630Z",
         "discovery_title": "Customize GitHub Copilot for your team",
         "discovery_published_at": "2026-11-18T16:00:13.000Z"
       },
@@ -1070,8 +1070,8 @@
       "article_id": "2026-11-18-gemini-4-neon-in-github-copilot-362ee7bc4f19",
       "source_url": "https://github.blog/changelog/2026-11-18-gemini-4-neon-in-github-copilot",
       "capture": {
-        "snapshot_sha256": "ecacf9be30b165b4d17f80ed669980b083099dac030316a4a1e04575d1d6b5b9",
-        "observed_at": "2026-11-29T03:01:58.321Z",
+        "snapshot_sha256": "0fecab36dae5e55244a76b4f1a904a7605568b28ede2daace8a68e29fa48d557",
+        "observed_at": "2026-11-29T13:19:44.983Z",
         "discovery_title": "Gemini 4 Neon in GitHub Copilot",
         "discovery_published_at": "2026-11-18T21:49:21.000Z"
       },
@@ -1085,8 +1085,8 @@
       "article_id": "2026-11-25-copilot-code-review-billing-will-default-to-the-organization-69c0601d70f9",
       "source_url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
       "capture": {
-        "snapshot_sha256": "54dd3e4618c9f9d584a8727fbe6f05c8857abfe9f1fe0ea13a0fe274573764e4",
-        "observed_at": "2026-11-29T03:01:58.807Z",
+        "snapshot_sha256": "dc2895ceff0d834173af6162022207669abfa5056b2a240447a7e979ff112fc5",
+        "observed_at": "2026-11-29T13:19:45.382Z",
         "discovery_title": "Copilot code review billing will default to the organization",
         "discovery_published_at": "2026-11-25T22:18:03.000Z"
       },
