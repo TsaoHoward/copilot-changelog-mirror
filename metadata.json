@@ -890,8 +890,8 @@
       "article_id": "2026-11-17-copilot-code-review-adaptive-effort-secret-detection-and-more-6beb5088ff95",
       "source_url": "https://github.blog/changelog/2026-11-17-copilot-code-review-adaptive-effort-secret-detection-and-more",
       "capture": {
-        "snapshot_sha256": "e090e98aa4b8770ce6a73e00512a9ac9e3f1dfebc0e1293e89be4176ed4ff938",
-        "observed_at": "2026-11-30T03:25:31.117Z",
+        "snapshot_sha256": "14774f5ebec41cb00c7f4657c45a204af7bf6ec978dd0987a457e8a06307ce9a",
+        "observed_at": "2026-11-30T15:21:47.854Z",
         "discovery_title": "Copilot code review: Adaptive effort, secret detection, and more",
         "discovery_published_at": "2026-11-17T18:02:05.000Z"
       },
@@ -905,8 +905,8 @@
       "article_id": "2026-11-17-github-copilot-app-microsoft-ignite-releases-c381f1f20c43",
       "source_url": "https://github.blog/changelog/2026-11-17-github-copilot-app-microsoft-ignite-releases",
       "capture": {
-        "snapshot_sha256": "fede93685c75f84100d76e313076bff4e2d8b93afc4baa23311ccb629b3411fd",
-        "observed_at": "2026-11-29T13:19:41.922Z",
+        "snapshot_sha256": "fc7b6d2225c2a71d776e0519d0038c6f696d4970ff6e5522aa5f5b7e351ed498",
+        "observed_at": "2026-11-30T15:21:48.425Z",
         "discovery_title": "GitHub Copilot app, Microsoft Ignite releases",
         "discovery_published_at": "2026-11-17T18:03:42.000Z"
       },
@@ -950,8 +950,8 @@
       "article_id": "2026-11-17-github-copilot-fusion-updates-more-availability-benchmarks-and-models-75073ab85494",
       "source_url": "https://github.blog/changelog/2026-11-17-github-copilot-fusion-updates-more-availability-benchmarks-and-models",
       "capture": {
-        "snapshot_sha256": "f9791e8f4064c27ff47dd8860b8f05a815ca862818efb0c58ac02cbbefc15ed4",
-        "observed_at": "2026-11-30T03:25:32.149Z",
+        "snapshot_sha256": "1f38ae996e702ba2aceca4049ec0a02e1499282b4324a66069f21577941476cd",
+        "observed_at": "2026-11-30T15:21:49.031Z",
         "discovery_title": "GitHub Copilot Fusion updates: more availability, benchmarks, and models",
         "discovery_published_at": "2026-11-17T18:04:48.000Z"
       },
@@ -1010,8 +1010,8 @@
       "article_id": "2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available-57e7781a892d",
       "source_url": "https://github.blog/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available",
       "capture": {
-        "snapshot_sha256": "7983d579c067cc2bf8533b3021ecf109586ba385debae08ec4f2f480606ee00f",
-        "observed_at": "2026-11-30T03:25:33.985Z",
+        "snapshot_sha256": "dd28beb87ba85eaf658bcc311269bd5a17e59b29c8bf4636cc212a505a448f40",
+        "observed_at": "2026-11-30T15:21:50.648Z",
         "discovery_title": "OpenAI’s GPT-6.2 Astra and GPT-6.2 Sol now available",
         "discovery_published_at": "2026-11-17T20:20:29.000Z"
       },
@@ -1040,8 +1040,8 @@
       "article_id": "2026-11-18-connect-supabase-box-calendly-and-more-to-copilot-8e2ce054ff04",
       "source_url": "https://github.blog/changelog/2026-11-18-connect-supabase-box-calendly-and-more-to-copilot",
       "capture": {
-        "snapshot_sha256": "11b10e40414f04b81ce17898c5d6676513ea42288c00d105ff63604eb126453a",
-        "observed_at": "2026-11-30T03:25:34.487Z",
+        "snapshot_sha256": "c2001435d9b1d4ff153c70d9affcd3f9c6d567678e42a43df03ded6179685119",
+        "observed_at": "2026-11-30T15:21:51.595Z",
         "discovery_title": "Connect Supabase, Box, Calendly, and more to Copilot",
         "discovery_published_at": "2026-11-18T22:04:50.000Z"
       },
@@ -1055,8 +1055,8 @@
       "article_id": "2026-11-18-customize-github-copilot-for-your-team-6e93a4cc0991",
       "source_url": "https://github.blog/changelog/2026-11-18-customize-github-copilot-for-your-team",
       "capture": {
-        "snapshot_sha256": "f03672ce5bd7953f5ed8f88e3563caea95d3dc83de7316c53b027e0ed19de7c7",
-        "observed_at": "2026-11-30T03:25:35.469Z",
+        "snapshot_sha256": "d220bfafdf7b14de92f384f67b5f54f7a149fd3f929f8506350c5f17869e2e33",
+        "observed_at": "2026-11-30T15:21:52.183Z",
         "discovery_title": "Customize GitHub Copilot for your team",
         "discovery_published_at": "2026-11-18T16:00:13.000Z"
       },
@@ -1070,8 +1070,8 @@
       "article_id": "2026-11-18-gemini-4-neon-in-github-copilot-362ee7bc4f19",
       "source_url": "https://github.blog/changelog/2026-11-18-gemini-4-neon-in-github-copilot",
       "capture": {
-        "snapshot_sha256": "0fecab36dae5e55244a76b4f1a904a7605568b28ede2daace8a68e29fa48d557",
-        "observed_at": "2026-11-29T13:19:44.983Z",
+        "snapshot_sha256": "22cf7de65bf87cb49ea115d927271af60d12506dfb6dc438c02d2fa96135540b",
+        "observed_at": "2026-11-30T15:21:52.786Z",
         "discovery_title": "Gemini 4 Neon in GitHub Copilot",
         "discovery_published_at": "2026-11-18T21:49:21.000Z"
       },
@@ -1085,8 +1085,8 @@
       "article_id": "2026-11-25-copilot-code-review-billing-will-default-to-the-organization-69c0601d70f9",
       "source_url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
       "capture": {
-        "snapshot_sha256": "bc074ccfe2c29c26923235d2eb6cc07e7d9e36ed9db0b5c42f1718505a483ba7",
-        "observed_at": "2026-11-30T03:25:36.325Z",
+        "snapshot_sha256": "58d4aa6d15864a1da3fbae24de231035a835fd5131d915753864d2bb1b1dcff1",
+        "observed_at": "2026-11-30T15:21:53.004Z",
         "discovery_title": "Copilot code review billing will default to the organization",
         "discovery_published_at": "2026-11-25T22:18:03.000Z"
       },
