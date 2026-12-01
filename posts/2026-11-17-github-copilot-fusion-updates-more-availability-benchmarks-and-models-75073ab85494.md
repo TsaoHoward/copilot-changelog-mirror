@@ -1,4 +1,4 @@
-![GitHub.com/copilot with Copilot Fusion selected and prompted to create an html weather app focused on NYC. Copilot Fusion High chooses single model to complete the task](https://github.blog/wp-content/uploads/2026/11/707030498-32736842-e930-46d7-b653-5841bc626d76.png?resize=2064%2C1096)
+![](https://github.blog/wp-content/uploads/2026/11/Changelog_Improvement_Headers_GitHubCopilotFusionUpdates.jpg?resize=2064%2C1096)
 
 Today, we’re expanding [GitHub Copilot Fusion](https://docs.github.com/copilot/concepts/models/copilot-fusion?utm_source=fusion-changelog-fusion-docs&utm_medium=changelog&utm_campaign=ignite-nov-2026) with new models, available on more Copilot surfaces, and results on two public Terminal-Bench leaderboards, giving you more ways to use Fusion and compare its performance.
 
