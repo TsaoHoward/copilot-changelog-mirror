@@ -1125,6 +1125,116 @@
         "published_at": "2026-11-30T21:12:27.000Z",
         "publication_path": "/posts/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/"
       }
+    },
+    "2026-12-01-a-rebuilt-command-palette-is-now-generally-available-1e171f911099": {
+      "article_id": "2026-12-01-a-rebuilt-command-palette-is-now-generally-available-1e171f911099",
+      "source_url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/",
+      "capture": {
+        "snapshot_sha256": "4115ec1a350ae5c036c4064ff3f25aadb90b6501aea12bfc215fc2bb136677fc",
+        "observed_at": "2026-12-03T21:31:56.670Z",
+        "discovery_title": "The GitHub command palette, rebuilt",
+        "discovery_published_at": "2026-12-01T20:08:10.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-01-deprecation-of-org-model-targeting-rules-preview-e864f9d1fc06": {
+      "article_id": "2026-12-01-deprecation-of-org-model-targeting-rules-preview-e864f9d1fc06",
+      "source_url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
+      "capture": {
+        "snapshot_sha256": "01dfd1c5d8c1c64061d9bd04bb212213af6f2b53313c146f4fb041d66b4e2ae6",
+        "observed_at": "2026-12-03T21:31:56.692Z",
+        "discovery_title": "Targeted organization model rules are closing down",
+        "discovery_published_at": "2026-12-01T22:10:45.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience-c309e1d28a6e": {
+      "article_id": "2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience-c309e1d28a6e",
+      "source_url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/",
+      "capture": {
+        "snapshot_sha256": "f716b0e40655d38a8d433ab8943a5ae2c27022b9b419491b4e164fcf2f876970",
+        "observed_at": "2026-12-03T21:31:56.749Z",
+        "discovery_title": "Upcoming GitHub platform limits protect the customer experience",
+        "discovery_published_at": "2026-12-01T21:10:28.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-02-billing-usage-report-api-limited-to-the-past-24-months-ec923355faac": {
+      "article_id": "2026-12-02-billing-usage-report-api-limited-to-the-past-24-months-ec923355faac",
+      "source_url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/",
+      "capture": {
+        "snapshot_sha256": "dda58c8d12fa551de333ae6f5e20b2f329cfe6fa33b276b86fc480f83b0f7047",
+        "observed_at": "2026-12-03T21:31:56.803Z",
+        "discovery_title": "Billing usage report API limited to the past 24 months",
+        "discovery_published_at": "2026-12-02T16:31:54.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo-330b81c62830": {
+      "article_id": "2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo-330b81c62830",
+      "source_url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
+      "capture": {
+        "snapshot_sha256": "8840038f1ad60afd42aed3825cc2f14faa02498279a9b6473839fae9e7bb7a90",
+        "observed_at": "2026-12-03T21:31:56.860Z",
+        "discovery_title": "pull_request_target enforcement begins December 2",
+        "discovery_published_at": "2026-12-02T13:44:10.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api-ce1a43a852ca": {
+      "article_id": "2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api-ce1a43a852ca",
+      "source_url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
+      "capture": {
+        "snapshot_sha256": "5f02f284b7ecbec878822e361bb92bf347ae2424408eef323c0817e38974bc46",
+        "observed_at": "2026-12-03T21:31:56.916Z",
+        "discovery_title": "Per-model token breakdown in the AI usage REST API",
+        "discovery_published_at": "2026-12-02T18:22:05.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-02-usage-reports-now-include-a-user-id-column-2ff48d0f5317": {
+      "article_id": "2026-12-02-usage-reports-now-include-a-user-id-column-2ff48d0f5317",
+      "source_url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/",
+      "capture": {
+        "snapshot_sha256": "cb108a1bfbebe4938585377edfd4a00528f391a8e70619b670c37cd6b466acd1",
+        "observed_at": "2026-12-03T21:31:56.937Z",
+        "discovery_title": "Usage reports now include a user ID column",
+        "discovery_published_at": "2026-12-02T16:07:21.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot-3a8c722919c5": {
+      "article_id": "2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot-3a8c722919c5",
+      "source_url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+      "capture": {
+        "snapshot_sha256": "6df60267690355ce33fee474cf84081d3c3b5aee2da58caf69b2aaa17fde7327",
+        "observed_at": "2026-12-03T21:31:56.992Z",
+        "discovery_title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+        "discovery_published_at": "2026-12-03T20:05:47.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-03-focused-issue-timeline-in-public-preview-0576056e1771": {
+      "article_id": "2026-12-03-focused-issue-timeline-in-public-preview-0576056e1771",
+      "source_url": "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/",
+      "capture": {
+        "snapshot_sha256": "a2580636f581899b7d741ffcfdea2943ea632ccfd9b5a0699f8110a25b621f25",
+        "observed_at": "2026-12-03T21:31:57.011Z",
+        "discovery_title": "Focused issue timeline in public preview",
+        "discovery_published_at": "2026-12-03T20:26:56.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-03-sha-256-git-repositories-are-now-in-public-preview-edf91e0906a6": {
+      "article_id": "2026-12-03-sha-256-git-repositories-are-now-in-public-preview-edf91e0906a6",
+      "source_url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
+      "capture": {
+        "snapshot_sha256": "b8c99ee55028aa951f6be99b9a28383266f8d0484cfb80555039a03976c1a1e0",
+        "observed_at": "2026-12-03T21:31:57.032Z",
+        "discovery_title": "SHA-256 Git repositories are now in public preview",
+        "discovery_published_at": "2026-12-03T17:11:20.000Z"
+      },
+      "canonical": null
     }
   }
 }
