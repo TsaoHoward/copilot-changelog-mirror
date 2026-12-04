@@ -1175,8 +1175,8 @@
       "article_id": "2026-12-02-billing-usage-report-api-limited-to-the-past-24-months-ec923355faac",
       "source_url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/",
       "capture": {
-        "snapshot_sha256": "dda58c8d12fa551de333ae6f5e20b2f329cfe6fa33b276b86fc480f83b0f7047",
-        "observed_at": "2026-12-03T21:31:56.803Z",
+        "snapshot_sha256": "8c95d864fd1103ce54f0ed20b8771708eab8bcdf1a39e327c229b628bfa0bed6",
+        "observed_at": "2026-12-04T11:02:14.915Z",
         "discovery_title": "Billing usage report API limited to the past 24 months",
         "discovery_published_at": "2026-12-02T16:31:54.000Z"
       },
@@ -1205,8 +1205,8 @@
       "article_id": "2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api-ce1a43a852ca",
       "source_url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
       "capture": {
-        "snapshot_sha256": "5f02f284b7ecbec878822e361bb92bf347ae2424408eef323c0817e38974bc46",
-        "observed_at": "2026-12-03T21:31:56.916Z",
+        "snapshot_sha256": "1129a4f44810087e4da27d03435d4f75d3886b49d74b6d4cffaa9c4a5aa76af5",
+        "observed_at": "2026-12-04T11:02:14.930Z",
         "discovery_title": "Per-model token breakdown in the AI usage REST API",
         "discovery_published_at": "2026-12-02T18:22:05.000Z"
       },
@@ -1220,8 +1220,8 @@
       "article_id": "2026-12-02-usage-reports-now-include-a-user-id-column-2ff48d0f5317",
       "source_url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/",
       "capture": {
-        "snapshot_sha256": "cb108a1bfbebe4938585377edfd4a00528f391a8e70619b670c37cd6b466acd1",
-        "observed_at": "2026-12-03T21:31:56.937Z",
+        "snapshot_sha256": "f36a075b8e6cefb010b1d08574b12e82f152a85bea96289152506f57a1aed38c",
+        "observed_at": "2026-12-04T11:02:15.001Z",
         "discovery_title": "Usage reports now include a user ID column",
         "discovery_published_at": "2026-12-02T16:07:21.000Z"
       },
@@ -1235,8 +1235,8 @@
       "article_id": "2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot-3a8c722919c5",
       "source_url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
       "capture": {
-        "snapshot_sha256": "6df60267690355ce33fee474cf84081d3c3b5aee2da58caf69b2aaa17fde7327",
-        "observed_at": "2026-12-03T21:31:56.992Z",
+        "snapshot_sha256": "95cfd48cd570427ac6a583e005799e9a0b2ddcccd675188afbf732ea77cc1796",
+        "observed_at": "2026-12-04T11:02:15.018Z",
         "discovery_title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
         "discovery_published_at": "2026-12-03T20:05:47.000Z"
       },
@@ -1246,12 +1246,23 @@
         "publication_path": "/posts/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/"
       }
     },
+    "2026-12-03-copilot-code-review-dependency-scans-ffd7ee15e29c": {
+      "article_id": "2026-12-03-copilot-code-review-dependency-scans-ffd7ee15e29c",
+      "source_url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+      "capture": {
+        "snapshot_sha256": "58319960963b7f20ccd5a9114dfec195ee7b25727721dcf03d2ff37e46ddf462",
+        "observed_at": "2026-12-04T11:02:15.085Z",
+        "discovery_title": "Copilot code review: Dependency vulnerability and license compliance scans",
+        "discovery_published_at": "2026-12-03T23:47:58.000Z"
+      },
+      "canonical": null
+    },
     "2026-12-03-focused-issue-timeline-in-public-preview-0576056e1771": {
       "article_id": "2026-12-03-focused-issue-timeline-in-public-preview-0576056e1771",
       "source_url": "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/",
       "capture": {
-        "snapshot_sha256": "a2580636f581899b7d741ffcfdea2943ea632ccfd9b5a0699f8110a25b621f25",
-        "observed_at": "2026-12-03T21:31:57.011Z",
+        "snapshot_sha256": "e70a3ce643f4417f2f37b2864c2f6f87e5c85f47908e1aac283b166c02402325",
+        "observed_at": "2026-12-04T11:02:15.155Z",
         "discovery_title": "Focused issue timeline in public preview",
         "discovery_published_at": "2026-12-03T20:26:56.000Z"
       },
@@ -1261,12 +1272,34 @@
         "publication_path": "/posts/2026-12-03-focused-issue-timeline-in-public-preview/"
       }
     },
+    "2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available-6a70b5a86725": {
+      "article_id": "2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available-6a70b5a86725",
+      "source_url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+      "capture": {
+        "snapshot_sha256": "8aae4a2ddf0b1cd716b48b8d3891afcc06207468f2639f67f609b94ffb07b1aa",
+        "observed_at": "2026-12-04T11:02:15.168Z",
+        "discovery_title": "GitHub Copilot server-to-server authentication is now generally available",
+        "discovery_published_at": "2026-12-04T01:29:34.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview-475c367e50ae": {
+      "article_id": "2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview-475c367e50ae",
+      "source_url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/",
+      "capture": {
+        "snapshot_sha256": "ad1cc5db9c5dcdbdfaa7656dd22b359ba07ad05283435d90597b35f7181b163d",
+        "observed_at": "2026-12-04T11:02:15.240Z",
+        "discovery_title": "Pull request Overview updates for comments and reviews",
+        "discovery_published_at": "2026-12-04T00:30:02.000Z"
+      },
+      "canonical": null
+    },
     "2026-12-03-sha-256-git-repositories-are-now-in-public-preview-edf91e0906a6": {
       "article_id": "2026-12-03-sha-256-git-repositories-are-now-in-public-preview-edf91e0906a6",
       "source_url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
       "capture": {
-        "snapshot_sha256": "b8c99ee55028aa951f6be99b9a28383266f8d0484cfb80555039a03976c1a1e0",
-        "observed_at": "2026-12-03T21:31:57.032Z",
+        "snapshot_sha256": "947ae922c0e2cfb4722b7ed21bf442107c9f21a84bc8d5a7800fea6072092f8f",
+        "observed_at": "2026-12-04T11:02:15.253Z",
         "discovery_title": "SHA-256 Git repositories are now in public preview",
         "discovery_published_at": "2026-12-03T17:11:20.000Z"
       },
@@ -1275,6 +1308,17 @@
         "published_at": "2026-12-03T17:11:20.000Z",
         "publication_path": "/posts/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/"
       }
+    },
+    "2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk-b418b0fb1915": {
+      "article_id": "2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk-b418b0fb1915",
+      "source_url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
+      "capture": {
+        "snapshot_sha256": "b2747125336eeca6b3dbd30a7bff0d81b8cc13d3af18d8719a8e32f77cf3eef0",
+        "observed_at": "2026-12-04T11:02:15.270Z",
+        "discovery_title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+        "discovery_published_at": "2026-12-04T09:57:29.000Z"
+      },
+      "canonical": null
     }
   }
 }
