@@ -48,6 +48,36 @@ function editorialRoot($: CheerioAPI): Cheerio<AnyNode> {
     root.append(content.clone());
     return root;
   }
+  const changelog = $(".markdown-body--changelog").first();
+  if (changelog.length) {
+    const root = $("<div></div>");
+    const main = changelog.closest("main");
+    if (main.length) {
+      const order = main.find("*").toArray();
+      const bodyIndex = order.indexOf(changelog[0]!);
+      const featured = main
+        .find("img")
+        .toArray()
+        .filter((image) => {
+          const node = $(image);
+          const alt = (node.attr("alt") ?? "").trim();
+          return (
+            order.indexOf(image) < bodyIndex &&
+            Boolean(alt) &&
+            !hidden(node) &&
+            node.attr("aria-hidden") !== "true"
+          );
+        })
+        .at(-1);
+      if (featured) {
+        const image = $(featured);
+        const figure = image.closest("picture,figure");
+        root.append(figure.length ? figure.clone() : image.clone());
+      }
+    }
+    root.append(changelog.clone());
+    return root;
+  }
   for (const selector of [
     "article",
     ".wp-block-changelog-entry__content",
@@ -445,6 +475,19 @@ function markdown(
     bulletListMarker: "-",
     codeBlockStyle: "fenced",
     emDelimiter: "*",
+  });
+  converter.addRule("bracketed-image-alt", {
+    filter: (node) =>
+      node.nodeName === "IMG" && /[\[\]]/.test(node.getAttribute("alt") ?? ""),
+    replacement: (_, node) => {
+      const image = node as HTMLElement;
+      const alt = (image.getAttribute("alt") ?? "")
+        .replaceAll("[", "&#91;")
+        .replaceAll("]", "&#93;");
+      const title = image.getAttribute("title");
+      const titleSuffix = title ? ` ${JSON.stringify(title)}` : "";
+      return `![${alt}](${image.getAttribute("src") ?? ""}${titleSuffix})`;
+    },
   });
   converter.addRule("section-anchors", {
     filter: ["h2", "h3", "h4", "h5", "h6"],
