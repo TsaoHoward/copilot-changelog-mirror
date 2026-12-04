@@ -1135,7 +1135,11 @@
         "discovery_title": "The GitHub command palette, rebuilt",
         "discovery_published_at": "2026-12-01T20:08:10.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "The GitHub command palette, rebuilt",
+        "published_at": "2026-12-01T20:08:10.000Z",
+        "publication_path": "/posts/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/"
+      }
     },
     "2026-12-01-deprecation-of-org-model-targeting-rules-preview-e864f9d1fc06": {
       "article_id": "2026-12-01-deprecation-of-org-model-targeting-rules-preview-e864f9d1fc06",
@@ -1146,7 +1150,11 @@
         "discovery_title": "Targeted organization model rules are closing down",
         "discovery_published_at": "2026-12-01T22:10:45.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Targeted organization model rules are closing down",
+        "published_at": "2026-12-01T22:10:45.000Z",
+        "publication_path": "/posts/2026-12-01-deprecation-of-org-model-targeting-rules-preview/"
+      }
     },
     "2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience-c309e1d28a6e": {
       "article_id": "2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience-c309e1d28a6e",
@@ -1157,7 +1165,11 @@
         "discovery_title": "Upcoming GitHub platform limits protect the customer experience",
         "discovery_published_at": "2026-12-01T21:10:28.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Upcoming GitHub platform limits protect the customer experience",
+        "published_at": "2026-12-01T21:10:28.000Z",
+        "publication_path": "/posts/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/"
+      }
     },
     "2026-12-02-billing-usage-report-api-limited-to-the-past-24-months-ec923355faac": {
       "article_id": "2026-12-02-billing-usage-report-api-limited-to-the-past-24-months-ec923355faac",
@@ -1168,7 +1180,11 @@
         "discovery_title": "Billing usage report API limited to the past 24 months",
         "discovery_published_at": "2026-12-02T16:31:54.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Billing usage report API limited to the past 24 months",
+        "published_at": "2026-12-02T16:31:54.000Z",
+        "publication_path": "/posts/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/"
+      }
     },
     "2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo-330b81c62830": {
       "article_id": "2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo-330b81c62830",
@@ -1179,7 +1195,11 @@
         "discovery_title": "pull_request_target enforcement begins December 2",
         "discovery_published_at": "2026-12-02T13:44:10.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "pull_request_target enforcement begins December 2",
+        "published_at": "2026-12-02T13:44:10.000Z",
+        "publication_path": "/posts/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/"
+      }
     },
     "2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api-ce1a43a852ca": {
       "article_id": "2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api-ce1a43a852ca",
@@ -1190,7 +1210,11 @@
         "discovery_title": "Per-model token breakdown in the AI usage REST API",
         "discovery_published_at": "2026-12-02T18:22:05.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Per-model token breakdown in the AI usage REST API",
+        "published_at": "2026-12-02T18:22:05.000Z",
+        "publication_path": "/posts/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/"
+      }
     },
     "2026-12-02-usage-reports-now-include-a-user-id-column-2ff48d0f5317": {
       "article_id": "2026-12-02-usage-reports-now-include-a-user-id-column-2ff48d0f5317",
@@ -1201,7 +1225,11 @@
         "discovery_title": "Usage reports now include a user ID column",
         "discovery_published_at": "2026-12-02T16:07:21.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Usage reports now include a user ID column",
+        "published_at": "2026-12-02T16:07:21.000Z",
+        "publication_path": "/posts/2026-12-02-usage-reports-now-include-a-user-id-column/"
+      }
     },
     "2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot-3a8c722919c5": {
       "article_id": "2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot-3a8c722919c5",
@@ -1212,7 +1240,11 @@
         "discovery_title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
         "discovery_published_at": "2026-12-03T20:05:47.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+        "published_at": "2026-12-03T20:05:47.000Z",
+        "publication_path": "/posts/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/"
+      }
     },
     "2026-12-03-focused-issue-timeline-in-public-preview-0576056e1771": {
       "article_id": "2026-12-03-focused-issue-timeline-in-public-preview-0576056e1771",
@@ -1223,7 +1255,11 @@
         "discovery_title": "Focused issue timeline in public preview",
         "discovery_published_at": "2026-12-03T20:26:56.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Focused issue timeline in public preview",
+        "published_at": "2026-12-03T20:26:56.000Z",
+        "publication_path": "/posts/2026-12-03-focused-issue-timeline-in-public-preview/"
+      }
     },
     "2026-12-03-sha-256-git-repositories-are-now-in-public-preview-edf91e0906a6": {
       "article_id": "2026-12-03-sha-256-git-repositories-are-now-in-public-preview-edf91e0906a6",
@@ -1234,7 +1270,11 @@
         "discovery_title": "SHA-256 Git repositories are now in public preview",
         "discovery_published_at": "2026-12-03T17:11:20.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "SHA-256 Git repositories are now in public preview",
+        "published_at": "2026-12-03T17:11:20.000Z",
+        "publication_path": "/posts/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/"
+      }
     }
   }
 }
