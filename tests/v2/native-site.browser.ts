@@ -891,3 +891,67 @@ test("native offline artifact preserves presentation and maintained search behav
     }),
   );
 });
+
+test("saved new changelog content is searchable while site chrome stays out of results", async (t) => {
+  const saved = new DirectoryFixture(t);
+  mkdirSync(join(saved.archive, "snapshots"), { recursive: true });
+  const bytes = readFileSync(
+    join(root, "tests/fixtures/changelog-layout/issue-timeline.html"),
+  );
+  const source =
+    "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/";
+  const manifest = updateCapture(emptyManifest(), source, {
+    snapshot_sha256: sha256(bytes),
+    observed_at: "2026-12-04T00:00:00.000Z",
+    discovery_title: "Focused issue timeline in public preview",
+    discovery_published_at: "2026-12-03T20:26:56.000Z",
+  });
+  const article = Object.values(manifest.articles)[0]!;
+  writeFileSync(
+    join(saved.archive, `snapshots/${article.article_id}.html`),
+    bytes,
+  );
+  writeFileSync(
+    join(saved.archive, "metadata.json"),
+    serializeManifest(manifest),
+  );
+  saved.persist("Saved new-format production evidence");
+
+  const rendered = await saved.cli("render");
+  assert.equal(rendered.code, 0, rendered.stderr);
+  saved.persist("Rendered new-format production evidence");
+
+  const output = join(saved.dir, "site-output");
+  const built = await promisify(execFile)(
+    process.execPath,
+    [
+      "--import",
+      "tsx",
+      join(root, "src/v2/native-site-cli.ts"),
+      "--archive-dir",
+      saved.archive,
+      "--output",
+      output,
+    ],
+    { cwd: root, maxBuffer: 8 * 1024 * 1024 },
+  );
+  const result = JSON.parse(built.stdout);
+  assert.equal(result.outcome, "success", built.stderr);
+  assert.equal(result.article_count, 1);
+
+  const serving = await serveArtifact(t, output, base);
+  const browser = await chromium.launch();
+  t.after(() => browser.close());
+  const { context, page } = await openArtifact(browser, serving.origin);
+  try {
+    await page.goto(serving.url);
+    await input(page).fill("repeatedly selecting Load more");
+    await expect(results(page).first()).toHaveText(
+      "Focused issue timeline in public preview",
+    );
+    await search(page, "Mirrored");
+  } finally {
+    await context.close();
+  }
+  assert.deepEqual(serving.missing, []);
+});

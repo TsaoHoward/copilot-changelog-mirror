@@ -74,6 +74,15 @@ function articleIn(output: string, slug: string) {
   return load(readFileSync(join(output, `posts/${slug}/index.html`), "utf8"));
 }
 
+function assertArticleMetadata(
+  article: ReturnType<typeof load>,
+  title: string,
+  publishedAt: string,
+) {
+  assert.equal(article("h1").text(), title);
+  assert.equal(article("time").attr("datetime"), publishedAt);
+}
+
 test("offline Render and Astro/Pagefind publish saved legacy and changelog layouts", async (t) => {
   const f = new DirectoryFixture(t);
   const { manifest: capturedManifest, captured } = seedArchive(f, [0, 1, 2]);
@@ -144,8 +153,7 @@ test("offline Render and Astro/Pagefind publish saved legacy and changelog layou
   assert.ok(existsSync(join(site, "pagefind/pagefind.js")));
 
   const legacy = articleIn(site, sources[0]!.path.split("/").at(-2)!);
-  assert.equal(legacy("h1").text(), sources[0]!.title);
-  assert.equal(legacy("time").attr("datetime"), sources[0]!.publishedAt);
+  assertArticleMetadata(legacy, sources[0]!.title, sources[0]!.publishedAt);
   assert.match(
     legacy(".article-body").text(),
     /Shared organization and enterprise skills/,
@@ -153,8 +161,7 @@ test("offline Render and Astro/Pagefind publish saved legacy and changelog layou
 
   const limits = articleIn(site, sources[1]!.path.split("/").at(-2)!);
   const limitsBody = limits(".article-body");
-  assert.equal(limits("h1").text(), sources[1]!.title);
-  assert.equal(limits("time").attr("datetime"), sources[1]!.publishedAt);
+  assertArticleMetadata(limits, sources[1]!.title, sources[1]!.publishedAt);
   assert.deepEqual(
     limitsBody
       .find("table tr")
@@ -185,8 +192,7 @@ test("offline Render and Astro/Pagefind publish saved legacy and changelog layou
 
   const timeline = articleIn(site, sources[2]!.path.split("/").at(-2)!);
   const timelineBody = timeline(".article-body");
-  assert.equal(timeline("h1").text(), sources[2]!.title);
-  assert.equal(timeline("time").attr("datetime"), sources[2]!.publishedAt);
+  assertArticleMetadata(timeline, sources[2]!.title, sources[2]!.publishedAt);
   assert.deepEqual(
     timelineBody
       .find("h2")
