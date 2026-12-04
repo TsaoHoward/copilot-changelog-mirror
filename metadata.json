@@ -1255,7 +1255,11 @@
         "discovery_title": "Copilot code review: Dependency vulnerability and license compliance scans",
         "discovery_published_at": "2026-12-03T23:47:58.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Copilot code review: Dependency vulnerability and license compliance scans",
+        "published_at": "2026-12-03T23:47:58.000Z",
+        "publication_path": "/posts/2026-12-03-copilot-code-review-dependency-scans/"
+      }
     },
     "2026-12-03-focused-issue-timeline-in-public-preview-0576056e1771": {
       "article_id": "2026-12-03-focused-issue-timeline-in-public-preview-0576056e1771",
@@ -1281,7 +1285,11 @@
         "discovery_title": "GitHub Copilot server-to-server authentication is now generally available",
         "discovery_published_at": "2026-12-04T01:29:34.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "GitHub Copilot server-to-server authentication is now generally available",
+        "published_at": "2026-12-04T01:29:34.000Z",
+        "publication_path": "/posts/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/"
+      }
     },
     "2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview-475c367e50ae": {
       "article_id": "2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview-475c367e50ae",
@@ -1292,7 +1300,11 @@
         "discovery_title": "Pull request Overview updates for comments and reviews",
         "discovery_published_at": "2026-12-04T00:30:02.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Pull request Overview updates for comments and reviews",
+        "published_at": "2026-12-04T00:30:02.000Z",
+        "publication_path": "/posts/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/"
+      }
     },
     "2026-12-03-sha-256-git-repositories-are-now-in-public-preview-edf91e0906a6": {
       "article_id": "2026-12-03-sha-256-git-repositories-are-now-in-public-preview-edf91e0906a6",
@@ -1318,7 +1330,11 @@
         "discovery_title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
         "discovery_published_at": "2026-12-04T09:57:29.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+        "published_at": "2026-12-04T09:57:29.000Z",
+        "publication_path": "/posts/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/"
+      }
     }
   }
 }
