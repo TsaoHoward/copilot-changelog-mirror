@@ -1250,8 +1250,8 @@
       "article_id": "2026-12-03-copilot-code-review-dependency-scans-ffd7ee15e29c",
       "source_url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
       "capture": {
-        "snapshot_sha256": "58319960963b7f20ccd5a9114dfec195ee7b25727721dcf03d2ff37e46ddf462",
-        "observed_at": "2026-12-04T11:02:15.085Z",
+        "snapshot_sha256": "81b9897d85e03a54b2783c81e1a3d787eab9fe9658795349135b0478e75c908e",
+        "observed_at": "2026-12-05T03:38:24.604Z",
         "discovery_title": "Copilot code review: Dependency vulnerability and license compliance scans",
         "discovery_published_at": "2026-12-03T23:47:58.000Z"
       },
@@ -1280,8 +1280,8 @@
       "article_id": "2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available-6a70b5a86725",
       "source_url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
       "capture": {
-        "snapshot_sha256": "8aae4a2ddf0b1cd716b48b8d3891afcc06207468f2639f67f609b94ffb07b1aa",
-        "observed_at": "2026-12-04T11:02:15.168Z",
+        "snapshot_sha256": "f52258e8538469b2155bf515e6d2462e62d2a58de4b33bec59907c9a74cee43c",
+        "observed_at": "2026-12-05T03:38:24.761Z",
         "discovery_title": "GitHub Copilot server-to-server authentication is now generally available",
         "discovery_published_at": "2026-12-04T01:29:34.000Z"
       },
@@ -1321,12 +1321,23 @@
         "publication_path": "/posts/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/"
       }
     },
+    "2026-12-04-billing-contact-emails-need-verification-81b94c6f2c80": {
+      "article_id": "2026-12-04-billing-contact-emails-need-verification-81b94c6f2c80",
+      "source_url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/",
+      "capture": {
+        "snapshot_sha256": "067a5926a50a342a369bddb52dadefbe16f5ce96ff132dc7e95f9e3be4658b9c",
+        "observed_at": "2026-12-05T03:38:24.869Z",
+        "discovery_title": "Billing contact email verification is now available",
+        "discovery_published_at": "2026-12-04T23:13:59.000Z"
+      },
+      "canonical": null
+    },
     "2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk-b418b0fb1915": {
       "article_id": "2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk-b418b0fb1915",
       "source_url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
       "capture": {
-        "snapshot_sha256": "b2747125336eeca6b3dbd30a7bff0d81b8cc13d3af18d8719a8e32f77cf3eef0",
-        "observed_at": "2026-12-04T11:02:15.270Z",
+        "snapshot_sha256": "75bc32dd9e798ddec426f41c323a6c566c3d4df2f23262d82d80163c53fc9564",
+        "observed_at": "2026-12-05T03:38:24.945Z",
         "discovery_title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
         "discovery_published_at": "2026-12-04T09:57:29.000Z"
       },
@@ -1335,6 +1346,50 @@
         "published_at": "2026-12-04T09:57:29.000Z",
         "publication_path": "/posts/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/"
       }
+    },
+    "2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports-7f08f357c504": {
+      "article_id": "2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports-7f08f357c504",
+      "source_url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
+      "capture": {
+        "snapshot_sha256": "4c0716efc74d327038eb1499add77b87fcb38a23c15334187ecaceb04dc8ce9e",
+        "observed_at": "2026-12-05T03:38:24.965Z",
+        "discovery_title": "Copilot usage metrics API adds user pull request activity",
+        "discovery_published_at": "2026-12-04T22:38:42.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases-ed6a9f1f59f6": {
+      "article_id": "2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases-ed6a9f1f59f6",
+      "source_url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+      "capture": {
+        "snapshot_sha256": "cdadecfcb0cbca574a09917458c0f623b8b1994f8337c4b7a6b58b2f40559ea6",
+        "observed_at": "2026-12-05T03:38:25.042Z",
+        "discovery_title": "GitHub Copilot in VS Code, November 2026 releases",
+        "discovery_published_at": "2026-12-04T20:53:47.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-04-repository-code-coverage-view-is-now-in-public-preview-c1e435fa74b8": {
+      "article_id": "2026-12-04-repository-code-coverage-view-is-now-in-public-preview-c1e435fa74b8",
+      "source_url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/",
+      "capture": {
+        "snapshot_sha256": "33f092e10c99007d7c9a8f2f46b6b6fe10ec826214beb332de8a61a246ef0835",
+        "observed_at": "2026-12-05T03:38:25.116Z",
+        "discovery_title": "Repository code coverage view is now in public preview",
+        "discovery_published_at": "2026-12-04T18:06:45.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga-972fae2a7e40": {
+      "article_id": "2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga-972fae2a7e40",
+      "source_url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/",
+      "capture": {
+        "snapshot_sha256": "ccdbf1aba876b068e6144b03148970dd559b10b795899b9df28767cf348712cc",
+        "observed_at": "2026-12-05T03:38:25.190Z",
+        "discovery_title": "New GitHub Apps and OAuth apps require expiring user tokens",
+        "discovery_published_at": "2026-12-04T22:59:55.000Z"
+      },
+      "canonical": null
     }
   }
 }
