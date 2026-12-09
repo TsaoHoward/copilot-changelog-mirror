@@ -1385,8 +1385,8 @@
       "article_id": "2026-12-04-repository-code-coverage-view-is-now-in-public-preview-c1e435fa74b8",
       "source_url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/",
       "capture": {
-        "snapshot_sha256": "33f092e10c99007d7c9a8f2f46b6b6fe10ec826214beb332de8a61a246ef0835",
-        "observed_at": "2026-12-05T03:38:25.116Z",
+        "snapshot_sha256": "01e2abc5463d02cba2ead7b6a35a19672e62b4d2390bed1c7262dae2d870cd48",
+        "observed_at": "2026-12-09T06:43:36.136Z",
         "discovery_title": "Repository code coverage view is now in public preview",
         "discovery_published_at": "2026-12-04T18:06:45.000Z"
       },
@@ -1400,8 +1400,8 @@
       "article_id": "2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga-972fae2a7e40",
       "source_url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/",
       "capture": {
-        "snapshot_sha256": "ccdbf1aba876b068e6144b03148970dd559b10b795899b9df28767cf348712cc",
-        "observed_at": "2026-12-05T03:38:25.190Z",
+        "snapshot_sha256": "1ed6fefdec9fd070b97431c7a371103d3740a9e3ee1904e654eb3f4c149f15b7",
+        "observed_at": "2026-12-09T06:43:36.217Z",
         "discovery_title": "New GitHub Apps and OAuth apps require expiring user tokens",
         "discovery_published_at": "2026-12-04T22:59:55.000Z"
       },
@@ -1410,6 +1410,61 @@
         "published_at": "2026-12-04T22:59:55.000Z",
         "publication_path": "/posts/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/"
       }
+    },
+    "2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga-43ebaa63b652": {
+      "article_id": "2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga-43ebaa63b652",
+      "source_url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/",
+      "capture": {
+        "snapshot_sha256": "ab02db3ca158ab201ce800b99d4428ebe14453beccdfa4cc668ba0f0710f50aa",
+        "observed_at": "2026-12-09T06:43:36.294Z",
+        "discovery_title": "Dependabot alerts now pause on inactive repositories",
+        "discovery_published_at": "2026-12-08T21:56:45.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-08-dependabot-will-require-docker-v23-or-higher-ga-fc1ecef9fdc7": {
+      "article_id": "2026-12-08-dependabot-will-require-docker-v23-or-higher-ga-fc1ecef9fdc7",
+      "source_url": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/",
+      "capture": {
+        "snapshot_sha256": "680d91030d3ea0f4a9b0fb850f64c571021f172c4722eaed26060efec86f2c2d",
+        "observed_at": "2026-12-09T06:43:36.376Z",
+        "discovery_title": "Dependabot self-hosted runners will require Docker 23+",
+        "discovery_published_at": "2026-12-08T22:21:55.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-08-manage-custom-pattern-dry-runs-via-rest-api-c2ae65c5d5cb": {
+      "article_id": "2026-12-08-manage-custom-pattern-dry-runs-via-rest-api-c2ae65c5d5cb",
+      "source_url": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/",
+      "capture": {
+        "snapshot_sha256": "d6980c9da77d004842483f15c9341868c8f6eddf70b391fd4124a204d2772e12",
+        "observed_at": "2026-12-09T06:43:36.452Z",
+        "discovery_title": "Manage custom pattern dry runs via REST API",
+        "discovery_published_at": "2026-12-08T21:56:25.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga-0581e91b98c2": {
+      "article_id": "2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga-0581e91b98c2",
+      "source_url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga/",
+      "capture": {
+        "snapshot_sha256": "e387677780b2e79cc5f9a8c1d6ddbf9d0b21b49f4a5054d511984ae6475f80d5",
+        "observed_at": "2026-12-09T06:43:36.533Z",
+        "discovery_title": "New Lightfield detector, fewer Google false positives",
+        "discovery_published_at": "2026-12-08T19:32:08.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs-80741cca04e1": {
+      "article_id": "2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs-80741cca04e1",
+      "source_url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/",
+      "capture": {
+        "snapshot_sha256": "738db6f1af80b615983fff82852a818869769dac39f0f02298069e11040ad4c4",
+        "observed_at": "2026-12-09T06:43:36.614Z",
+        "discovery_title": "Secret scanning for GitHub Actions workflow logs is generally available",
+        "discovery_published_at": "2026-12-08T21:48:06.000Z"
+      },
+      "canonical": null
     }
   }
 }
