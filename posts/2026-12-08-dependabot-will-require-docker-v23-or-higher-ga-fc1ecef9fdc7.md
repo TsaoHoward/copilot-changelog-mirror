@@ -1,0 +1,5 @@
+Starting February 1, 2027, Dependabot updates on self-hosted runners using Docker will require [Docker Engine 23.0.0 or higher](https://docs.docker.com/engine/release-notes/23.0/#2300) (released February 2023). If you manually pull Dependabot images for an air-gapped instance, that machine must also run Docker 23.0.0 or higher.
+
+Dependabot self-hosted jobs on older Docker versions will fail once the requirement takes effect. Check the Docker Engine version on your runners and upgrade if needed. If you use Actions Runner Controller in `dind` mode, check the version of your `docker:dind` image. The chart's default, unpinned tag already meets this requirement.
+
+To learn more, see the [self-hosted runner requirements](https://docs.github.com/code-security/reference/supply-chain-security/dependabot-on-actions#requirements-for-using-dependabot-with-self-hosted-runners) and the [GitHub Enterprise Server runner requirements](https://docs.github.com/enterprise-server@latest/admin/managing-github-actions-for-your-enterprise/enabling-github-actions-for-github-enterprise-server/managing-self-hosted-runners-for-dependabot-updates).

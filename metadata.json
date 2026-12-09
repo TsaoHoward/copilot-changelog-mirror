@@ -1420,7 +1420,11 @@
         "discovery_title": "Dependabot alerts now pause on inactive repositories",
         "discovery_published_at": "2026-12-08T21:56:45.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Dependabot alerts now pause on inactive repositories",
+        "published_at": "2026-12-08T21:56:45.000Z",
+        "publication_path": "/posts/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/"
+      }
     },
     "2026-12-08-dependabot-will-require-docker-v23-or-higher-ga-fc1ecef9fdc7": {
       "article_id": "2026-12-08-dependabot-will-require-docker-v23-or-higher-ga-fc1ecef9fdc7",
@@ -1431,7 +1435,11 @@
         "discovery_title": "Dependabot self-hosted runners will require Docker 23+",
         "discovery_published_at": "2026-12-08T22:21:55.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Dependabot self-hosted runners will require Docker 23+",
+        "published_at": "2026-12-08T22:21:55.000Z",
+        "publication_path": "/posts/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/"
+      }
     },
     "2026-12-08-manage-custom-pattern-dry-runs-via-rest-api-c2ae65c5d5cb": {
       "article_id": "2026-12-08-manage-custom-pattern-dry-runs-via-rest-api-c2ae65c5d5cb",
@@ -1442,7 +1450,11 @@
         "discovery_title": "Manage custom pattern dry runs via REST API",
         "discovery_published_at": "2026-12-08T21:56:25.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Manage custom pattern dry runs via REST API",
+        "published_at": "2026-12-08T21:56:25.000Z",
+        "publication_path": "/posts/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/"
+      }
     },
     "2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga-0581e91b98c2": {
       "article_id": "2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga-0581e91b98c2",
@@ -1453,7 +1465,11 @@
         "discovery_title": "New Lightfield detector, fewer Google false positives",
         "discovery_published_at": "2026-12-08T19:32:08.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "New Lightfield detector, fewer Google false positives",
+        "published_at": "2026-12-08T19:32:08.000Z",
+        "publication_path": "/posts/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga/"
+      }
     },
     "2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs-80741cca04e1": {
       "article_id": "2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs-80741cca04e1",
@@ -1464,7 +1480,11 @@
         "discovery_title": "Secret scanning for GitHub Actions workflow logs is generally available",
         "discovery_published_at": "2026-12-08T21:48:06.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Secret scanning for GitHub Actions workflow logs is generally available",
+        "published_at": "2026-12-08T21:48:06.000Z",
+        "publication_path": "/posts/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/"
+      }
     }
   }
 }
