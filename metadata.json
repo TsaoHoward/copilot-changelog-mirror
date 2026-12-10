@@ -1411,6 +1411,17 @@
         "publication_path": "/posts/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/"
       }
     },
+    "2026-12-07-github-copilot-in-visual-studio-november-update-2-1b92951f070f": {
+      "article_id": "2026-12-07-github-copilot-in-visual-studio-november-update-2-1b92951f070f",
+      "source_url": "https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/",
+      "capture": {
+        "snapshot_sha256": "a23f28fcc5ae9dff03d622b7e6ab0c7d79dfed17303110f043fb9fc9993c60cb",
+        "observed_at": "2026-12-10T11:34:25.026Z",
+        "discovery_title": "GitHub Copilot in Visual Studio — November update",
+        "discovery_published_at": "2026-12-07T23:47:58.000Z"
+      },
+      "canonical": null
+    },
     "2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga-43ebaa63b652": {
       "article_id": "2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga-43ebaa63b652",
       "source_url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/",
@@ -1485,6 +1496,28 @@
         "published_at": "2026-12-08T21:48:06.000Z",
         "publication_path": "/posts/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/"
       }
+    },
+    "2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app-44c0612fc059": {
+      "article_id": "2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app-44c0612fc059",
+      "source_url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
+      "capture": {
+        "snapshot_sha256": "ccf3858b2597eb3cb85e711372c32376fec062ca8869116aa32cd5d21e16e566",
+        "observed_at": "2026-12-10T11:34:25.366Z",
+        "discovery_title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+        "discovery_published_at": "2026-12-10T06:51:01.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga-1771dc92518d": {
+      "article_id": "2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga-1771dc92518d",
+      "source_url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+      "capture": {
+        "snapshot_sha256": "e5991145d49985d66f1c2ed8cb05f362205eb346ee6a28093baaf3fa5bbcf1e1",
+        "observed_at": "2026-12-10T11:34:25.442Z",
+        "discovery_title": "Severity filters for GitHub Copilot code review",
+        "discovery_published_at": "2026-12-09T22:36:10.000Z"
+      },
+      "canonical": null
     }
   }
 }
