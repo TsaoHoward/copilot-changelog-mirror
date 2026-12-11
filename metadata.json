@@ -1540,7 +1540,11 @@
         "discovery_title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
         "discovery_published_at": "2026-12-10T17:56:49.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+        "published_at": "2026-12-10T17:56:49.000Z",
+        "publication_path": "/posts/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/"
+      }
     },
     "2026-12-10-image-generation-in-copilot-ga-8023c013a38b": {
       "article_id": "2026-12-10-image-generation-in-copilot-ga-8023c013a38b",
@@ -1551,7 +1555,11 @@
         "discovery_title": "Image generation in GitHub Copilot is generally available",
         "discovery_published_at": "2026-12-10T17:42:01.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Image generation in GitHub Copilot is generally available",
+        "published_at": "2026-12-10T17:42:01.000Z",
+        "publication_path": "/posts/2026-12-10-image-generation-in-copilot-ga/"
+      }
     },
     "2026-12-10-issue-artifacts-ga-58ebb1f8099d": {
       "article_id": "2026-12-10-issue-artifacts-ga-58ebb1f8099d",
@@ -1562,7 +1570,11 @@
         "discovery_title": "Issue artifacts are now generally available",
         "discovery_published_at": "2026-12-10T18:37:50.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Issue artifacts are now generally available",
+        "published_at": "2026-12-10T18:37:50.000Z",
+        "publication_path": "/posts/2026-12-10-issue-artifacts-ga/"
+      }
     },
     "2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview-20826cff8d15": {
       "article_id": "2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview-20826cff8d15",
@@ -1573,7 +1585,11 @@
         "discovery_title": "Issue statuses and repository boards preview improvements",
         "discovery_published_at": "2026-12-10T19:43:04.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Issue statuses and repository boards preview improvements",
+        "published_at": "2026-12-10T19:43:04.000Z",
+        "publication_path": "/posts/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/"
+      }
     },
     "2026-12-10-programmatic-tool-calling-in-github-copilot-d099b972c445": {
       "article_id": "2026-12-10-programmatic-tool-calling-in-github-copilot-d099b972c445",
@@ -1584,7 +1600,11 @@
         "discovery_title": "Programmatic tool calling in GitHub Copilot",
         "discovery_published_at": "2026-12-10T19:34:24.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Programmatic tool calling in GitHub Copilot",
+        "published_at": "2026-12-10T19:34:24.000Z",
+        "publication_path": "/posts/2026-12-10-programmatic-tool-calling-in-github-copilot/"
+      }
     },
     "2026-12-10-view-and-remove-organization-access-to-your-npm-packages-8f7aa77710cb": {
       "article_id": "2026-12-10-view-and-remove-organization-access-to-your-npm-packages-8f7aa77710cb",
@@ -1595,7 +1615,11 @@
         "discovery_title": "View and remove organization access to your npm packages",
         "discovery_published_at": "2026-12-10T17:57:14.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "View and remove organization access to your npm packages",
+        "published_at": "2026-12-10T17:57:14.000Z",
+        "publication_path": "/posts/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/"
+      }
     }
   }
 }
