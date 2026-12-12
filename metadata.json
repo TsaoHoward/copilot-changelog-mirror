@@ -1505,8 +1505,8 @@
       "article_id": "2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app-44c0612fc059",
       "source_url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
       "capture": {
-        "snapshot_sha256": "d340fc734da2908ccf5af1f138624d1f0ec822d0f742274b6bad266b811463d0",
-        "observed_at": "2026-12-11T11:33:28.172Z",
+        "snapshot_sha256": "da5a6784d008775b6fd0a1b60a0f46b9ea85cb0072a254819e03c1cf6c3a98c7",
+        "observed_at": "2026-12-12T11:50:58.584Z",
         "discovery_title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
         "discovery_published_at": "2026-12-10T06:51:01.000Z"
       },
@@ -1520,8 +1520,8 @@
       "article_id": "2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga-1771dc92518d",
       "source_url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
       "capture": {
-        "snapshot_sha256": "02ec941bf73f6cd9eb6f87e58ecc6df7418e33758852579bd51a5667b6114827",
-        "observed_at": "2026-12-11T11:33:28.184Z",
+        "snapshot_sha256": "9142337df2ede6db116c59a4b1b7790beca6cc692a390a24cd4ee77a10ea827f",
+        "observed_at": "2026-12-12T11:50:58.661Z",
         "discovery_title": "Severity filters for GitHub Copilot code review",
         "discovery_published_at": "2026-12-09T22:36:10.000Z"
       },
@@ -1535,8 +1535,8 @@
       "article_id": "2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga-bcd3a34d6a74",
       "source_url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
       "capture": {
-        "snapshot_sha256": "c799312d8bad19b3745c724b36e292d28fac578a9bc3c94b212a2f28787226bb",
-        "observed_at": "2026-12-11T11:33:28.196Z",
+        "snapshot_sha256": "e852303f3d079c4b0c4ade49817d1a86f02a09091ab19049ee35147cbd562f52",
+        "observed_at": "2026-12-12T11:50:58.678Z",
         "discovery_title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
         "discovery_published_at": "2026-12-10T17:56:49.000Z"
       },
@@ -1550,8 +1550,8 @@
       "article_id": "2026-12-10-image-generation-in-copilot-ga-8023c013a38b",
       "source_url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/",
       "capture": {
-        "snapshot_sha256": "1fc9a8e69c915ad166abd8c80d8b98f4e814e43875194ff4c1944cefcdcf5549",
-        "observed_at": "2026-12-11T11:33:28.208Z",
+        "snapshot_sha256": "bdfc6989251acfec08c998ee9c3ec536b33129961da166177ece64ffdcc6abe8",
+        "observed_at": "2026-12-12T11:50:58.759Z",
         "discovery_title": "Image generation in GitHub Copilot is generally available",
         "discovery_published_at": "2026-12-10T17:42:01.000Z"
       },
@@ -1565,8 +1565,8 @@
       "article_id": "2026-12-10-issue-artifacts-ga-58ebb1f8099d",
       "source_url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
       "capture": {
-        "snapshot_sha256": "45e5e8eaaf13979b837ee79a2ef4353a45271d1c7b375ae05c3f9238245b2b6b",
-        "observed_at": "2026-12-11T11:33:28.219Z",
+        "snapshot_sha256": "1810a1ba80189403dbbf50f43d1735dec0a73773a8d91955db1f98ed77fdc18a",
+        "observed_at": "2026-12-12T11:50:58.772Z",
         "discovery_title": "Issue artifacts are now generally available",
         "discovery_published_at": "2026-12-10T18:37:50.000Z"
       },
@@ -1580,8 +1580,8 @@
       "article_id": "2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview-20826cff8d15",
       "source_url": "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/",
       "capture": {
-        "snapshot_sha256": "fba0ff89dd04823310265327ca9e4a78544bd58c9560df7077dc011a078244a7",
-        "observed_at": "2026-12-11T11:33:28.231Z",
+        "snapshot_sha256": "ca6d4466b3d092505b66ce1e2e64fc239bb5f01373af034e7c5ecf5497b1b255",
+        "observed_at": "2026-12-12T11:50:58.850Z",
         "discovery_title": "Issue statuses and repository boards preview improvements",
         "discovery_published_at": "2026-12-10T19:43:04.000Z"
       },
@@ -1595,8 +1595,8 @@
       "article_id": "2026-12-10-programmatic-tool-calling-in-github-copilot-d099b972c445",
       "source_url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
       "capture": {
-        "snapshot_sha256": "5323a636198ebe24a827435247d6ad990900a5527322c653fafb52781b94812f",
-        "observed_at": "2026-12-11T11:33:28.242Z",
+        "snapshot_sha256": "874e9ff031adef403495222fd70fa6a1bff8f746ceae47cabaf9ec4a81fb1924",
+        "observed_at": "2026-12-12T11:50:58.928Z",
         "discovery_title": "Programmatic tool calling in GitHub Copilot",
         "discovery_published_at": "2026-12-10T19:34:24.000Z"
       },
@@ -1610,8 +1610,8 @@
       "article_id": "2026-12-10-view-and-remove-organization-access-to-your-npm-packages-8f7aa77710cb",
       "source_url": "https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/",
       "capture": {
-        "snapshot_sha256": "9cad736799d35786f76ee904c25a654a15e0ad6fe35b122e2c4e4d201e03ce03",
-        "observed_at": "2026-12-11T11:33:28.256Z",
+        "snapshot_sha256": "ea0c5dafc0a1adfd0b06232b10e15a67bfb78b33f51176dd4025e44a26ccd1eb",
+        "observed_at": "2026-12-12T11:50:59.010Z",
         "discovery_title": "View and remove organization access to your npm packages",
         "discovery_published_at": "2026-12-10T17:57:14.000Z"
       },
@@ -1620,6 +1620,28 @@
         "published_at": "2026-12-10T17:57:14.000Z",
         "publication_path": "/posts/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/"
       }
+    },
+    "2026-12-11-gpt-6-3-astra-in-github-copilot-031cbdb51e66": {
+      "article_id": "2026-12-11-gpt-6-3-astra-in-github-copilot-031cbdb51e66",
+      "source_url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+      "capture": {
+        "snapshot_sha256": "027c92c1922ee7c58842f71e08878b2563154fecd52880af212d8b4812ddb064",
+        "observed_at": "2026-12-12T11:50:59.091Z",
+        "discovery_title": "GPT-6.3 Astra in GitHub Copilot",
+        "discovery_published_at": "2026-12-12T00:36:06.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-11-two-fixes-to-copilot-usage-reporting-ga-c3c13bb71344": {
+      "article_id": "2026-12-11-two-fixes-to-copilot-usage-reporting-ga-c3c13bb71344",
+      "source_url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+      "capture": {
+        "snapshot_sha256": "f3a89a91afc804bf0504270f0aea9c24b3299ec4b7b4f87ce29f777ddbf38fd6",
+        "observed_at": "2026-12-12T11:50:59.171Z",
+        "discovery_title": "Improvements to GitHub Copilot usage reporting",
+        "discovery_published_at": "2026-12-12T00:11:13.000Z"
+      },
+      "canonical": null
     }
   }
 }
