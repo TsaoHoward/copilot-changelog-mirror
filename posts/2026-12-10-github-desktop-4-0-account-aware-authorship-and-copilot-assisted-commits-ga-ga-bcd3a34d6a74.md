@@ -1,4 +1,4 @@
-![The GitHub Desktop Changes panel in dark mode, centered on a dark green glow, where the Copilot icon animates above "Let Copilot write your commits" and the Commit to main button](https://blog.github.com/media/changelog/github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/header.png)
+![The GitHub Desktop Changes panel in dark mode, centered on a dark green glow, where the Copilot icon sits above "Let Copilot write your commits" and the Commit to main button](https://blog.github.com/media/changelog/github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/header.png)
 
 GitHub Desktop 4.0 is here, with two big changes to how you commit: each account gets its own commit identity, and GitHub Copilot groups your changes into focused commits for you.
 

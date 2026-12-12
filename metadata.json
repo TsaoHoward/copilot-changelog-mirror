@@ -1630,7 +1630,11 @@
         "discovery_title": "GPT-6.3 Astra in GitHub Copilot",
         "discovery_published_at": "2026-12-12T00:36:06.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "GPT-6.3 Astra in GitHub Copilot",
+        "published_at": "2026-12-12T00:36:06.000Z",
+        "publication_path": "/posts/2026-12-11-gpt-6-3-astra-in-github-copilot/"
+      }
     },
     "2026-12-11-two-fixes-to-copilot-usage-reporting-ga-c3c13bb71344": {
       "article_id": "2026-12-11-two-fixes-to-copilot-usage-reporting-ga-c3c13bb71344",
@@ -1641,7 +1645,11 @@
         "discovery_title": "Improvements to GitHub Copilot usage reporting",
         "discovery_published_at": "2026-12-12T00:11:13.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Improvements to GitHub Copilot usage reporting",
+        "published_at": "2026-12-12T00:11:13.000Z",
+        "publication_path": "/posts/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/"
+      }
     }
   }
 }
