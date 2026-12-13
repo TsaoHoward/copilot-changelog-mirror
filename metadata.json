@@ -1505,8 +1505,8 @@
       "article_id": "2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app-44c0612fc059",
       "source_url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
       "capture": {
-        "snapshot_sha256": "da5a6784d008775b6fd0a1b60a0f46b9ea85cb0072a254819e03c1cf6c3a98c7",
-        "observed_at": "2026-12-12T11:50:58.584Z",
+        "snapshot_sha256": "1fd6657b13d57b87af2837e6f76c6bca51fc37953800312de29d8bfce4b7a344",
+        "observed_at": "2026-12-13T09:39:18.089Z",
         "discovery_title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
         "discovery_published_at": "2026-12-10T06:51:01.000Z"
       },
@@ -1550,8 +1550,8 @@
       "article_id": "2026-12-10-image-generation-in-copilot-ga-8023c013a38b",
       "source_url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/",
       "capture": {
-        "snapshot_sha256": "bdfc6989251acfec08c998ee9c3ec536b33129961da166177ece64ffdcc6abe8",
-        "observed_at": "2026-12-12T11:50:58.759Z",
+        "snapshot_sha256": "b829ca220f86faf192df6998576ef5a469cc683111cb176d681282d4ec08c0d5",
+        "observed_at": "2026-12-13T09:39:18.252Z",
         "discovery_title": "Image generation in GitHub Copilot is generally available",
         "discovery_published_at": "2026-12-10T17:42:01.000Z"
       },
@@ -1595,8 +1595,8 @@
       "article_id": "2026-12-10-programmatic-tool-calling-in-github-copilot-d099b972c445",
       "source_url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
       "capture": {
-        "snapshot_sha256": "874e9ff031adef403495222fd70fa6a1bff8f746ceae47cabaf9ec4a81fb1924",
-        "observed_at": "2026-12-12T11:50:58.928Z",
+        "snapshot_sha256": "665d090cce9a40ded2319b1cd0626ee745e1625722fd89954717e5703a57284d",
+        "observed_at": "2026-12-13T09:39:18.485Z",
         "discovery_title": "Programmatic tool calling in GitHub Copilot",
         "discovery_published_at": "2026-12-10T19:34:24.000Z"
       },
@@ -1625,8 +1625,8 @@
       "article_id": "2026-12-11-gpt-6-3-astra-in-github-copilot-031cbdb51e66",
       "source_url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
       "capture": {
-        "snapshot_sha256": "027c92c1922ee7c58842f71e08878b2563154fecd52880af212d8b4812ddb064",
-        "observed_at": "2026-12-12T11:50:59.091Z",
+        "snapshot_sha256": "219268dd5ffbed18e8d392e63a2449e9f70c7de2a5bc9470795c80bd3bf13e5d",
+        "observed_at": "2026-12-13T09:39:18.644Z",
         "discovery_title": "GPT-6.3 Astra in GitHub Copilot",
         "discovery_published_at": "2026-12-12T00:36:06.000Z"
       },
@@ -1640,8 +1640,8 @@
       "article_id": "2026-12-11-two-fixes-to-copilot-usage-reporting-ga-c3c13bb71344",
       "source_url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
       "capture": {
-        "snapshot_sha256": "f3a89a91afc804bf0504270f0aea9c24b3299ec4b7b4f87ce29f777ddbf38fd6",
-        "observed_at": "2026-12-12T11:50:59.171Z",
+        "snapshot_sha256": "ff7f9e6138a33fbe06ffd2310ee311024afae2706f305e9d279fff6f39f8d9ae",
+        "observed_at": "2026-12-13T09:39:18.659Z",
         "discovery_title": "Improvements to GitHub Copilot usage reporting",
         "discovery_published_at": "2026-12-12T00:11:13.000Z"
       },
@@ -1650,6 +1650,17 @@
         "published_at": "2026-12-12T00:11:13.000Z",
         "publication_path": "/posts/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/"
       }
+    },
+    "2026-12-12-decision-models-in-github-copilot-cli-and-sdk-b3a2a4699990": {
+      "article_id": "2026-12-12-decision-models-in-github-copilot-cli-and-sdk-b3a2a4699990",
+      "source_url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "capture": {
+        "snapshot_sha256": "98eeb9de869983a506b5b60027823c705ccb6982721c20c56a5ab8fc4e1facd2",
+        "observed_at": "2026-12-13T09:39:18.674Z",
+        "discovery_title": "Decision models in GitHub Copilot",
+        "discovery_published_at": "2026-12-12T20:14:56.000Z"
+      },
+      "canonical": null
     }
   }
 }
