@@ -27,4 +27,4 @@ Programmatic tool calling is off by default during public preview:
 
 Programmatic tool calling is available in public preview for all GitHub Copilot plans, off by default. On Copilot Business and Copilot Enterprise, access follows your organization's existing Copilot policies.
 
-Get started in the [Copilot SDK documentation](https://github.com/microsoft/copilot-sdk).
+For more information, see [Programmatic tool calling for GitHub Copilot](https://docs.github.com/copilot/concepts/prompting-and-context/programmatic-tool-calling).
