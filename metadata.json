@@ -1595,8 +1595,8 @@
       "article_id": "2026-12-10-programmatic-tool-calling-in-github-copilot-d099b972c445",
       "source_url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
       "capture": {
-        "snapshot_sha256": "665d090cce9a40ded2319b1cd0626ee745e1625722fd89954717e5703a57284d",
-        "observed_at": "2026-12-13T09:39:18.485Z",
+        "snapshot_sha256": "a426e11bc524e9b797819c6447f66c80a9f717912000df98bf031438afb79169",
+        "observed_at": "2026-12-14T09:58:45.133Z",
         "discovery_title": "Programmatic tool calling in GitHub Copilot",
         "discovery_published_at": "2026-12-10T19:34:24.000Z"
       },
