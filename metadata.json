@@ -1675,7 +1675,11 @@
         "discovery_title": "npm to end direct publishing with bypass-2FA tokens",
         "discovery_published_at": "2026-12-14T20:10:38.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "npm to end direct publishing with bypass-2FA tokens",
+        "published_at": "2026-12-14T20:10:38.000Z",
+        "publication_path": "/posts/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/"
+      }
     },
     "2026-12-14-package-firewall-now-supports-pypi-packages-4261e1d82f34": {
       "article_id": "2026-12-14-package-firewall-now-supports-pypi-packages-4261e1d82f34",
@@ -1686,7 +1690,11 @@
         "discovery_title": "Package firewall now supports Python packages",
         "discovery_published_at": "2026-12-14T18:23:16.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Package firewall now supports Python packages",
+        "published_at": "2026-12-14T18:23:16.000Z",
+        "publication_path": "/posts/2026-12-14-package-firewall-now-supports-pypi-packages/"
+      }
     },
     "2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale-02fd53cd5090": {
       "article_id": "2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale-02fd53cd5090",
@@ -1697,7 +1705,11 @@
         "discovery_title": "Agent Merge in the cloud adds review fixes and easier rollout",
         "discovery_published_at": "2026-12-15T15:42:40.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Agent Merge in the cloud adds review fixes and easier rollout",
+        "published_at": "2026-12-15T15:42:40.000Z",
+        "publication_path": "/posts/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/"
+      }
     },
     "2026-12-15-copilot-automations-easier-sharing-and-new-tools-2c869848a53d": {
       "article_id": "2026-12-15-copilot-automations-easier-sharing-and-new-tools-2c869848a53d",
@@ -1708,7 +1720,11 @@
         "discovery_title": "Copilot Automations: easier sharing and new tools",
         "discovery_published_at": "2026-12-15T15:42:40.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Copilot Automations: easier sharing and new tools",
+        "published_at": "2026-12-15T15:42:40.000Z",
+        "publication_path": "/posts/2026-12-15-copilot-automations-easier-sharing-and-new-tools/"
+      }
     },
     "2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount-02f8a2c0a345": {
       "article_id": "2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount-02f8a2c0a345",
@@ -1719,7 +1735,11 @@
         "discovery_title": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
         "discovery_published_at": "2026-12-15T15:42:40.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
+        "published_at": "2026-12-15T15:42:40.000Z",
+        "publication_path": "/posts/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/"
+      }
     },
     "2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option-bf6b1659f65c": {
       "article_id": "2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option-bf6b1659f65c",
@@ -1730,7 +1750,11 @@
         "discovery_title": "GitHub Copilot now supports computer use in cloud sessions",
         "discovery_published_at": "2026-12-15T15:42:40.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "GitHub Copilot now supports computer use in cloud sessions",
+        "published_at": "2026-12-15T15:42:40.000Z",
+        "publication_path": "/posts/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/"
+      }
     },
     "2026-12-15-github-noodles-in-technical-preview-8ad938bbb2da": {
       "article_id": "2026-12-15-github-noodles-in-technical-preview-8ad938bbb2da",
@@ -1741,7 +1765,11 @@
         "discovery_title": "GitHub Noodles is in technical preview",
         "discovery_published_at": "2026-12-15T15:42:40.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "GitHub Noodles is in technical preview",
+        "published_at": "2026-12-15T15:42:40.000Z",
+        "publication_path": "/posts/2026-12-15-github-noodles-in-technical-preview/"
+      }
     },
     "2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud-f91febb20de1": {
       "article_id": "2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud-f91febb20de1",
@@ -1752,7 +1780,11 @@
         "discovery_title": "New ways to build and test with Copilot in the cloud",
         "discovery_published_at": "2026-12-15T15:42:40.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "New ways to build and test with Copilot in the cloud",
+        "published_at": "2026-12-15T15:42:40.000Z",
+        "publication_path": "/posts/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/"
+      }
     },
     "2026-12-15-pull-request-artifacts-public-preview-2887519e3c9f": {
       "article_id": "2026-12-15-pull-request-artifacts-public-preview-2887519e3c9f",
@@ -1763,7 +1795,11 @@
         "discovery_title": "Pull request artifacts are now in public preview",
         "discovery_published_at": "2026-12-15T15:42:40.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Pull request artifacts are now in public preview",
+        "published_at": "2026-12-15T15:42:40.000Z",
+        "publication_path": "/posts/2026-12-15-pull-request-artifacts-public-preview/"
+      }
     },
     "2026-12-15-trigger-version-updates-from-the-dependabot-api-ga-88ac7943888a": {
       "article_id": "2026-12-15-trigger-version-updates-from-the-dependabot-api-ga-88ac7943888a",
@@ -1774,7 +1810,11 @@
         "discovery_title": "Trigger Dependabot version updates with the REST API",
         "discovery_published_at": "2026-12-15T14:31:48.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Trigger Dependabot version updates with the REST API",
+        "published_at": "2026-12-15T14:31:48.000Z",
+        "publication_path": "/posts/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga/"
+      }
     }
   }
 }
