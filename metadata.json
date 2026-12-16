@@ -1765,7 +1765,11 @@
         "discovery_title": "GitHub Copilot models deprecated on December 14, 2026",
         "discovery_published_at": "2026-12-15T21:59:30.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "GitHub Copilot models deprecated on December 14, 2026",
+        "published_at": "2026-12-15T21:59:30.000Z",
+        "publication_path": "/posts/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/"
+      }
     },
     "2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available-77c3c283318a": {
       "article_id": "2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available-77c3c283318a",
@@ -1776,7 +1780,11 @@
         "discovery_title": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
         "discovery_published_at": "2026-12-15T21:10:27.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+        "published_at": "2026-12-15T21:10:27.000Z",
+        "publication_path": "/posts/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/"
+      }
     },
     "2026-12-15-github-enterprise-server-3-23-ga-ceff02a730a6": {
       "article_id": "2026-12-15-github-enterprise-server-3-23-ga-ceff02a730a6",
@@ -1787,7 +1795,11 @@
         "discovery_title": "GitHub Enterprise Server 3.23 is now generally available",
         "discovery_published_at": "2026-12-15T20:55:08.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "GitHub Enterprise Server 3.23 is now generally available",
+        "published_at": "2026-12-15T20:55:08.000Z",
+        "publication_path": "/posts/2026-12-15-github-enterprise-server-3-23-ga/"
+      }
     },
     "2026-12-15-github-noodles-in-technical-preview-8ad938bbb2da": {
       "article_id": "2026-12-15-github-noodles-in-technical-preview-8ad938bbb2da",
@@ -1813,7 +1825,11 @@
         "discovery_title": "Kimi K3.1 Pro is now available in GitHub Copilot",
         "discovery_published_at": "2026-12-15T21:31:11.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+        "published_at": "2026-12-15T21:31:11.000Z",
+        "publication_path": "/posts/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/"
+      }
     },
     "2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga-196ece09f070": {
       "article_id": "2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga-196ece09f070",
@@ -1824,7 +1840,11 @@
         "discovery_title": "Secret scanning adds detectors for Datadog and Siemens",
         "discovery_published_at": "2026-12-16T02:20:04.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Secret scanning adds detectors for Datadog and Siemens",
+        "published_at": "2026-12-16T02:20:04.000Z",
+        "publication_path": "/posts/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/"
+      }
     },
     "2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud-f91febb20de1": {
       "article_id": "2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud-f91febb20de1",
@@ -1850,7 +1870,11 @@
         "discovery_title": "On-demand secret scanning expands to VS Code Chat",
         "discovery_published_at": "2026-12-16T02:12:13.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "On-demand secret scanning expands to VS Code Chat",
+        "published_at": "2026-12-16T02:12:13.000Z",
+        "publication_path": "/posts/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/"
+      }
     },
     "2026-12-15-pull-request-artifacts-public-preview-2887519e3c9f": {
       "article_id": "2026-12-15-pull-request-artifacts-public-preview-2887519e3c9f",
