@@ -1700,8 +1700,8 @@
       "article_id": "2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale-02fd53cd5090",
       "source_url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
       "capture": {
-        "snapshot_sha256": "222fae13c5f0616d05a42df4f6fe0b125896d1c3a269f2788c52dff4cefee22f",
-        "observed_at": "2026-12-15T16:00:39.118Z",
+        "snapshot_sha256": "c3ff4d6cae223e56e574582a7e17c366bc002262a45911d35660936edf190225",
+        "observed_at": "2026-12-16T09:49:48.896Z",
         "discovery_title": "Agent Merge in the cloud adds review fixes and easier rollout",
         "discovery_published_at": "2026-12-15T15:42:40.000Z"
       },
@@ -1715,8 +1715,8 @@
       "article_id": "2026-12-15-copilot-automations-easier-sharing-and-new-tools-2c869848a53d",
       "source_url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/",
       "capture": {
-        "snapshot_sha256": "6c418b6f0975689534db652c1f644862d51de0cf06dacb45685d37367fb00369",
-        "observed_at": "2026-12-15T16:00:39.189Z",
+        "snapshot_sha256": "79904a0566885306cd0e2e8bbf31ff6b775fa0bb91143e53b48e5cdbb0c960ea",
+        "observed_at": "2026-12-16T09:49:48.977Z",
         "discovery_title": "Copilot Automations: easier sharing and new tools",
         "discovery_published_at": "2026-12-15T15:42:40.000Z"
       },
@@ -1745,8 +1745,8 @@
       "article_id": "2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option-bf6b1659f65c",
       "source_url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
       "capture": {
-        "snapshot_sha256": "ca16e2cc407e530c0df1bc6c1de51699fc271e751b48ded3a89482f0109151eb",
-        "observed_at": "2026-12-15T16:00:39.338Z",
+        "snapshot_sha256": "612201b4352114c2e997afd3a9abd55512ebfa75248e7f1ef8856b35fa5d2a6b",
+        "observed_at": "2026-12-16T09:49:49.057Z",
         "discovery_title": "GitHub Copilot now supports computer use in cloud sessions",
         "discovery_published_at": "2026-12-15T15:42:40.000Z"
       },
@@ -1755,6 +1755,39 @@
         "published_at": "2026-12-15T15:42:40.000Z",
         "publication_path": "/posts/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/"
       }
+    },
+    "2026-12-15-github-copilot-models-deprecated-on-december-14-2026-d71259c76250": {
+      "article_id": "2026-12-15-github-copilot-models-deprecated-on-december-14-2026-d71259c76250",
+      "source_url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+      "capture": {
+        "snapshot_sha256": "077a7be8f6f116a34173bd1bd571e4488e8ee86db30c6bba3b8a391aff52a32f",
+        "observed_at": "2026-12-16T09:49:49.077Z",
+        "discovery_title": "GitHub Copilot models deprecated on December 14, 2026",
+        "discovery_published_at": "2026-12-15T21:59:30.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available-77c3c283318a": {
+      "article_id": "2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available-77c3c283318a",
+      "source_url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/",
+      "capture": {
+        "snapshot_sha256": "398a7f957d209f826ac1d3afb550930758d35ddb40406f2b28afbc835f4a8d77",
+        "observed_at": "2026-12-16T09:49:49.094Z",
+        "discovery_title": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+        "discovery_published_at": "2026-12-15T21:10:27.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-15-github-enterprise-server-3-23-ga-ceff02a730a6": {
+      "article_id": "2026-12-15-github-enterprise-server-3-23-ga-ceff02a730a6",
+      "source_url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/",
+      "capture": {
+        "snapshot_sha256": "38c48fc1af4af4c71d13dea1ab33129aca204d84df0cbf0acfc088ac4179a073",
+        "observed_at": "2026-12-16T09:49:49.174Z",
+        "discovery_title": "GitHub Enterprise Server 3.23 is now generally available",
+        "discovery_published_at": "2026-12-15T20:55:08.000Z"
+      },
+      "canonical": null
     },
     "2026-12-15-github-noodles-in-technical-preview-8ad938bbb2da": {
       "article_id": "2026-12-15-github-noodles-in-technical-preview-8ad938bbb2da",
@@ -1771,6 +1804,28 @@
         "publication_path": "/posts/2026-12-15-github-noodles-in-technical-preview/"
       }
     },
+    "2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot-628fd5e50f67": {
+      "article_id": "2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot-628fd5e50f67",
+      "source_url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+      "capture": {
+        "snapshot_sha256": "8458d09ab4e01ee055ef8312235360f04d7c3db5bd8dfe77ab63ef5d4f8b5518",
+        "observed_at": "2026-12-16T09:49:49.253Z",
+        "discovery_title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+        "discovery_published_at": "2026-12-15T21:31:11.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga-196ece09f070": {
+      "article_id": "2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga-196ece09f070",
+      "source_url": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/",
+      "capture": {
+        "snapshot_sha256": "967fb6f8e3c4e31de0275a4fd2a98b4f82ad5076285a89aaf831933a7a247f2d",
+        "observed_at": "2026-12-16T09:49:49.336Z",
+        "discovery_title": "Secret scanning adds detectors for Datadog and Siemens",
+        "discovery_published_at": "2026-12-16T02:20:04.000Z"
+      },
+      "canonical": null
+    },
     "2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud-f91febb20de1": {
       "article_id": "2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud-f91febb20de1",
       "source_url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/",
@@ -1786,12 +1841,23 @@
         "publication_path": "/posts/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/"
       }
     },
+    "2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat-b4d984e4568a": {
+      "article_id": "2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat-b4d984e4568a",
+      "source_url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+      "capture": {
+        "snapshot_sha256": "af9fa405ba9e9a92f3b792ebeb1259d44b86e8cbb2aec837d6140a7539a916ce",
+        "observed_at": "2026-12-16T09:49:49.414Z",
+        "discovery_title": "On-demand secret scanning expands to VS Code Chat",
+        "discovery_published_at": "2026-12-16T02:12:13.000Z"
+      },
+      "canonical": null
+    },
     "2026-12-15-pull-request-artifacts-public-preview-2887519e3c9f": {
       "article_id": "2026-12-15-pull-request-artifacts-public-preview-2887519e3c9f",
       "source_url": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/",
       "capture": {
-        "snapshot_sha256": "5b27fae84b3e345846835e7e3877960349afa9513b82aca07f398d528d1364f2",
-        "observed_at": "2026-12-15T16:00:39.565Z",
+        "snapshot_sha256": "d6c4087df0c150220bc576eeafe46d4b49131eb8d1e98a46210ffd67cb5c1bec",
+        "observed_at": "2026-12-16T09:49:49.493Z",
         "discovery_title": "Pull request artifacts are now in public preview",
         "discovery_published_at": "2026-12-15T15:42:40.000Z"
       },
