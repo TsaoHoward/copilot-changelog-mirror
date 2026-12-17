@@ -1835,8 +1835,8 @@
       "article_id": "2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga-196ece09f070",
       "source_url": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/",
       "capture": {
-        "snapshot_sha256": "967fb6f8e3c4e31de0275a4fd2a98b4f82ad5076285a89aaf831933a7a247f2d",
-        "observed_at": "2026-12-16T09:49:49.336Z",
+        "snapshot_sha256": "eaaec7c23c3eb5c3590477d3e4807681755f1a5cd70bb4528fc0dd7ff646a644",
+        "observed_at": "2026-12-17T02:21:19.202Z",
         "discovery_title": "Secret scanning adds detectors for Datadog and Siemens",
         "discovery_published_at": "2026-12-16T02:20:04.000Z"
       },
@@ -1865,8 +1865,8 @@
       "article_id": "2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat-b4d984e4568a",
       "source_url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
       "capture": {
-        "snapshot_sha256": "af9fa405ba9e9a92f3b792ebeb1259d44b86e8cbb2aec837d6140a7539a916ce",
-        "observed_at": "2026-12-16T09:49:49.414Z",
+        "snapshot_sha256": "f3bdc6619eaa6bf3d73dfcb22f4d9f93745d7e371bade90925d3c7da1e52f234",
+        "observed_at": "2026-12-17T02:21:19.238Z",
         "discovery_title": "On-demand secret scanning expands to VS Code Chat",
         "discovery_published_at": "2026-12-16T02:12:13.000Z"
       },
@@ -1905,6 +1905,94 @@
         "published_at": "2026-12-15T14:31:48.000Z",
         "publication_path": "/posts/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga/"
       }
+    },
+    "2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic-50d42373b66a": {
+      "article_id": "2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic-50d42373b66a",
+      "source_url": "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/",
+      "capture": {
+        "snapshot_sha256": "2e6f29e380d5305a934b00664e014a2c0ef34af9a7ba1056a5957f6ad49b7485",
+        "observed_at": "2026-12-17T02:21:19.272Z",
+        "discovery_title": "New IP ranges for GitHub Enterprise Importer",
+        "discovery_published_at": "2026-12-16T16:11:41.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api-19508bb1e087": {
+      "article_id": "2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api-19508bb1e087",
+      "source_url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
+      "capture": {
+        "snapshot_sha256": "0025a237ee6394f6980f5c6ea0d67ccadc61e2ba9c2e49c010df85716535a52c",
+        "observed_at": "2026-12-17T02:21:19.291Z",
+        "discovery_title": "Assign code scanning alerts to agentic autofix via REST API",
+        "discovery_published_at": "2026-12-16T19:42:21.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview-dd31dade8a2b": {
+      "article_id": "2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview-dd31dade8a2b",
+      "source_url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/",
+      "capture": {
+        "snapshot_sha256": "0f4f3c5efe81f61257b0177df68e2d7cc5f65977a7fb2942bb6dc857bdaf66d4",
+        "observed_at": "2026-12-17T02:21:19.303Z",
+        "discovery_title": "Weekly scheduled AI scans for repositories",
+        "discovery_published_at": "2026-12-16T11:50:25.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-16-enterprise-teams-now-support-up-to-15000-members-5183f82fbc21": {
+      "article_id": "2026-12-16-enterprise-teams-now-support-up-to-15000-members-5183f82fbc21",
+      "source_url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/",
+      "capture": {
+        "snapshot_sha256": "3bba13fb27fdb9200432ed927243ff2fd9da67d803a1cada073e4aa8aad0958d",
+        "observed_at": "2026-12-17T02:21:19.339Z",
+        "discovery_title": "Enterprise teams now support up to 15,000 members",
+        "discovery_published_at": "2026-12-16T21:24:56.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-16-ghes-metered-license-apis-ga-4227f905ace0": {
+      "article_id": "2026-12-16-ghes-metered-license-apis-ga-4227f905ace0",
+      "source_url": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga/",
+      "capture": {
+        "snapshot_sha256": "6ac94857e014fa1ee5d3c9a388562d2dd351d3bba168c2724a9b44e9f46b2e98",
+        "observed_at": "2026-12-17T02:21:19.374Z",
+        "discovery_title": "Download GitHub Enterprise Server licenses with the REST API",
+        "discovery_published_at": "2026-12-16T14:49:35.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga-e00047b08f5e": {
+      "article_id": "2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga-e00047b08f5e",
+      "source_url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/",
+      "capture": {
+        "snapshot_sha256": "a1ed3de6ec9eb254e10b0141ee0f9b243ec9cdc161b723e1f064062989eed34c",
+        "observed_at": "2026-12-17T02:21:19.389Z",
+        "discovery_title": "GitHub CLI: Expiring tokens by default for new sign-ins",
+        "discovery_published_at": "2026-12-16T21:58:26.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-16-github-copilot-in-xcode-now-in-stable-ga-0593a1cc3664": {
+      "article_id": "2026-12-16-github-copilot-in-xcode-now-in-stable-ga-0593a1cc3664",
+      "source_url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+      "capture": {
+        "snapshot_sha256": "5116381fb32608262b1cb1258cb7c91ce0c9ad75f1403f33522cc8d30abbce2b",
+        "observed_at": "2026-12-17T02:21:19.431Z",
+        "discovery_title": "GitHub Copilot is now generally available in Xcode",
+        "discovery_published_at": "2026-12-17T01:09:56.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-16-mcp-apps-in-ghcp-app-public-preview-7e782466285d": {
+      "article_id": "2026-12-16-mcp-apps-in-ghcp-app-public-preview-7e782466285d",
+      "source_url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+      "capture": {
+        "snapshot_sha256": "3fdac9062309f1b91aa177b0526173093acab6cc23951890c519751781dede45",
+        "observed_at": "2026-12-17T02:21:19.442Z",
+        "discovery_title": "MCP Apps in the GitHub Copilot app",
+        "discovery_published_at": "2026-12-16T16:50:08.000Z"
+      },
+      "canonical": null
     }
   }
 }
