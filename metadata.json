@@ -1915,7 +1915,11 @@
         "discovery_title": "New IP ranges for GitHub Enterprise Importer",
         "discovery_published_at": "2026-12-16T16:11:41.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "New IP ranges for GitHub Enterprise Importer",
+        "published_at": "2026-12-16T16:11:41.000Z",
+        "publication_path": "/posts/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/"
+      }
     },
     "2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api-19508bb1e087": {
       "article_id": "2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api-19508bb1e087",
@@ -1926,7 +1930,11 @@
         "discovery_title": "Assign code scanning alerts to agentic autofix via REST API",
         "discovery_published_at": "2026-12-16T19:42:21.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Assign code scanning alerts to agentic autofix via REST API",
+        "published_at": "2026-12-16T19:42:21.000Z",
+        "publication_path": "/posts/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/"
+      }
     },
     "2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview-dd31dade8a2b": {
       "article_id": "2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview-dd31dade8a2b",
@@ -1937,7 +1945,11 @@
         "discovery_title": "Weekly scheduled AI scans for repositories",
         "discovery_published_at": "2026-12-16T11:50:25.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Weekly scheduled AI scans for repositories",
+        "published_at": "2026-12-16T11:50:25.000Z",
+        "publication_path": "/posts/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/"
+      }
     },
     "2026-12-16-enterprise-teams-now-support-up-to-15000-members-5183f82fbc21": {
       "article_id": "2026-12-16-enterprise-teams-now-support-up-to-15000-members-5183f82fbc21",
@@ -1948,7 +1960,11 @@
         "discovery_title": "Enterprise teams now support up to 15,000 members",
         "discovery_published_at": "2026-12-16T21:24:56.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Enterprise teams now support up to 15,000 members",
+        "published_at": "2026-12-16T21:24:56.000Z",
+        "publication_path": "/posts/2026-12-16-enterprise-teams-now-support-up-to-15000-members/"
+      }
     },
     "2026-12-16-ghes-metered-license-apis-ga-4227f905ace0": {
       "article_id": "2026-12-16-ghes-metered-license-apis-ga-4227f905ace0",
@@ -1959,7 +1975,11 @@
         "discovery_title": "Download GitHub Enterprise Server licenses with the REST API",
         "discovery_published_at": "2026-12-16T14:49:35.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Download GitHub Enterprise Server licenses with the REST API",
+        "published_at": "2026-12-16T14:49:35.000Z",
+        "publication_path": "/posts/2026-12-16-ghes-metered-license-apis-ga/"
+      }
     },
     "2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga-e00047b08f5e": {
       "article_id": "2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga-e00047b08f5e",
@@ -1970,7 +1990,11 @@
         "discovery_title": "GitHub CLI: Expiring tokens by default for new sign-ins",
         "discovery_published_at": "2026-12-16T21:58:26.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "GitHub CLI: Expiring tokens by default for new sign-ins",
+        "published_at": "2026-12-16T21:58:26.000Z",
+        "publication_path": "/posts/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/"
+      }
     },
     "2026-12-16-github-copilot-in-xcode-now-in-stable-ga-0593a1cc3664": {
       "article_id": "2026-12-16-github-copilot-in-xcode-now-in-stable-ga-0593a1cc3664",
@@ -1981,7 +2005,11 @@
         "discovery_title": "GitHub Copilot is now generally available in Xcode",
         "discovery_published_at": "2026-12-17T01:09:56.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "GitHub Copilot is now generally available in Xcode",
+        "published_at": "2026-12-17T01:09:56.000Z",
+        "publication_path": "/posts/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/"
+      }
     },
     "2026-12-16-mcp-apps-in-ghcp-app-public-preview-7e782466285d": {
       "article_id": "2026-12-16-mcp-apps-in-ghcp-app-public-preview-7e782466285d",
@@ -1992,7 +2020,11 @@
         "discovery_title": "MCP Apps in the GitHub Copilot app",
         "discovery_published_at": "2026-12-16T16:50:08.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "MCP Apps in the GitHub Copilot app",
+        "published_at": "2026-12-16T16:50:08.000Z",
+        "publication_path": "/posts/2026-12-16-mcp-apps-in-ghcp-app-public-preview/"
+      }
     }
   }
 }
