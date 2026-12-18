@@ -2035,7 +2035,11 @@
         "discovery_title": "GitHub Code Quality checks billing before you enable it",
         "discovery_published_at": "2026-12-17T16:20:31.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "GitHub Code Quality checks billing before you enable it",
+        "published_at": "2026-12-17T16:20:31.000Z",
+        "publication_path": "/posts/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/"
+      }
     },
     "2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga-757af6d81012": {
       "article_id": "2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga-757af6d81012",
@@ -2046,7 +2050,11 @@
         "discovery_title": "GitHub Copilot app versions now available in the usage metrics API",
         "discovery_published_at": "2026-12-18T00:46:43.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "GitHub Copilot app versions now available in the usage metrics API",
+        "published_at": "2026-12-18T00:46:43.000Z",
+        "publication_path": "/posts/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/"
+      }
     },
     "2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics-f7984861a185": {
       "article_id": "2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics-f7984861a185",
@@ -2057,7 +2065,11 @@
         "discovery_title": "Corrected VS Code agent counts in Copilot usage metrics",
         "discovery_published_at": "2026-12-18T00:58:37.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Corrected VS Code agent counts in Copilot usage metrics",
+        "published_at": "2026-12-18T00:58:37.000Z",
+        "publication_path": "/posts/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/"
+      }
     },
     "2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server-5537dc015911": {
       "article_id": "2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server-5537dc015911",
@@ -2068,7 +2080,11 @@
         "discovery_title": "List GitHub Code Quality findings with the GitHub MCP server",
         "discovery_published_at": "2026-12-17T21:38:38.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "List GitHub Code Quality findings with the GitHub MCP server",
+        "published_at": "2026-12-17T21:38:38.000Z",
+        "publication_path": "/posts/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/"
+      }
     },
     "2026-12-17-pull-request-overview-page-improvements-public-preview-871133923398": {
       "article_id": "2026-12-17-pull-request-overview-page-improvements-public-preview-871133923398",
@@ -2079,7 +2095,11 @@
         "discovery_title": "Rerun checks and manage reviews from pull request Overview",
         "discovery_published_at": "2026-12-17T20:17:50.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Rerun checks and manage reviews from pull request Overview",
+        "published_at": "2026-12-17T20:17:50.000Z",
+        "publication_path": "/posts/2026-12-17-pull-request-overview-page-improvements-public-preview/"
+      }
     },
     "2026-12-17-secret-risk-assessments-show-enterprise-public-leaks-fc244bacdc78": {
       "article_id": "2026-12-17-secret-risk-assessments-show-enterprise-public-leaks-fc244bacdc78",
@@ -2090,7 +2110,11 @@
         "discovery_title": "Secret risk assessments now show enterprise public leaks",
         "discovery_published_at": "2026-12-17T16:46:51.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Secret risk assessments now show enterprise public leaks",
+        "published_at": "2026-12-17T16:46:51.000Z",
+        "publication_path": "/posts/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/"
+      }
     },
     "2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles-f4c4a9a78fcb": {
       "article_id": "2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles-f4c4a9a78fcb",
@@ -2101,7 +2125,11 @@
         "discovery_title": "Customize GitHub Copilot in the cloud with dotfiles",
         "discovery_published_at": "2026-12-17T17:45:23.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Customize GitHub Copilot in the cloud with dotfiles",
+        "published_at": "2026-12-17T17:45:23.000Z",
+        "publication_path": "/posts/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/"
+      }
     }
   }
 }
