@@ -2045,8 +2045,8 @@
       "article_id": "2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga-757af6d81012",
       "source_url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
       "capture": {
-        "snapshot_sha256": "7ab77ef0da82bbc91e194536fc07dfe774cdcfa41b41edb4cd9c326ab2a32d72",
-        "observed_at": "2026-12-18T01:29:02.587Z",
+        "snapshot_sha256": "39d38b4dc920e811a058e4edb36b67aff6547a8edf2db689763b343a53d54e30",
+        "observed_at": "2026-12-19T01:15:46.689Z",
         "discovery_title": "GitHub Copilot app versions now available in the usage metrics API",
         "discovery_published_at": "2026-12-18T00:46:43.000Z"
       },
@@ -2060,8 +2060,8 @@
       "article_id": "2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics-f7984861a185",
       "source_url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
       "capture": {
-        "snapshot_sha256": "414535b037928361d3af9b9404b767b2d620aba1bf4da4998a6815ed11673cf4",
-        "observed_at": "2026-12-18T01:29:02.607Z",
+        "snapshot_sha256": "a58f32ae233fe2fdf51b7c4c3a5737d334acaeb98a556103b5df6e79c626b719",
+        "observed_at": "2026-12-19T01:15:46.772Z",
         "discovery_title": "Corrected VS Code agent counts in Copilot usage metrics",
         "discovery_published_at": "2026-12-18T00:58:37.000Z"
       },
@@ -2075,8 +2075,8 @@
       "article_id": "2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server-5537dc015911",
       "source_url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
       "capture": {
-        "snapshot_sha256": "d95f6cc415cece2f9954fd7e6dc8ca166065bb3008d3848f2cf93c90d6c45bc6",
-        "observed_at": "2026-12-18T01:29:02.627Z",
+        "snapshot_sha256": "9e25da317656ab76001bb3d2fff5520fb531d156b5fd1576498b10c29a62942c",
+        "observed_at": "2026-12-19T01:15:46.852Z",
         "discovery_title": "List GitHub Code Quality findings with the GitHub MCP server",
         "discovery_published_at": "2026-12-17T21:38:38.000Z"
       },
@@ -2120,8 +2120,8 @@
       "article_id": "2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles-f4c4a9a78fcb",
       "source_url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
       "capture": {
-        "snapshot_sha256": "5691ed906701e3f8721fe4366ba005858aa3497d6934cf87e0ca8597b4fc0b46",
-        "observed_at": "2026-12-18T01:29:02.729Z",
+        "snapshot_sha256": "72e403f9b7c274deb837dd9a79e77d00f75bf28acbf68809288d84ab846ec74c",
+        "observed_at": "2026-12-19T01:15:47.013Z",
         "discovery_title": "Customize GitHub Copilot in the cloud with dotfiles",
         "discovery_published_at": "2026-12-17T17:45:23.000Z"
       },
@@ -2130,6 +2130,61 @@
         "published_at": "2026-12-17T17:45:23.000Z",
         "publication_path": "/posts/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/"
       }
+    },
+    "2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ-35182766d781": {
+      "article_id": "2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ-35182766d781",
+      "source_url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
+      "capture": {
+        "snapshot_sha256": "5ade2c5dbb7ceea716120c18fd784ed316d32debadced13f2b23d0c344b9363d",
+        "observed_at": "2026-12-19T01:15:47.031Z",
+        "discovery_title": "AI Scan adds alerts for weak and classical cryptography",
+        "discovery_published_at": "2026-12-18T13:37:18.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-18-gemini-helium-in-github-copilot-75074d94d592": {
+      "article_id": "2026-12-18-gemini-helium-in-github-copilot-75074d94d592",
+      "source_url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+      "capture": {
+        "snapshot_sha256": "8ed4d0158e85ad354a4f78d177b6808bf3823e0c1fbdc83804ecaeb679aee35f",
+        "observed_at": "2026-12-19T01:15:47.048Z",
+        "discovery_title": "Gemini Helium in GitHub Copilot",
+        "discovery_published_at": "2026-12-18T18:58:43.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-18-github-apps-now-trust-actions-workflows-as-credentials-8e8fbe7ca882": {
+      "article_id": "2026-12-18-github-apps-now-trust-actions-workflows-as-credentials-8e8fbe7ca882",
+      "source_url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+      "capture": {
+        "snapshot_sha256": "fffc98ce4683c1355eb356bb56fe7787d934dbf56d03002eec4176d73db10d88",
+        "observed_at": "2026-12-19T01:15:47.064Z",
+        "discovery_title": "GitHub Apps now trust Actions workflows as credentials",
+        "discovery_published_at": "2026-12-18T19:13:01.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-18-github-copilot-models-deprecated-on-december-18-2026-81d5c3cae86d": {
+      "article_id": "2026-12-18-github-copilot-models-deprecated-on-december-18-2026-81d5c3cae86d",
+      "source_url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+      "capture": {
+        "snapshot_sha256": "610f51de905b752f548c4b43f1bf45acc2989005e48180a5a7a7030151abb18d",
+        "observed_at": "2026-12-19T01:15:47.081Z",
+        "discovery_title": "GitHub Copilot models deprecated on December 18, 2026",
+        "discovery_published_at": "2026-12-18T19:18:01.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga-7ff01e4a273d": {
+      "article_id": "2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga-7ff01e4a273d",
+      "source_url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
+      "capture": {
+        "snapshot_sha256": "f5c30c2f09a37a322d6c3d961b505db0a2f4a2d7c88c352bb3fa7841c3512bb8",
+        "observed_at": "2026-12-19T01:15:47.093Z",
+        "discovery_title": "Separate policy for Copilot in GitHub Mobile",
+        "discovery_published_at": "2026-12-18T13:32:36.000Z"
+      },
+      "canonical": null
     }
   }
 }
