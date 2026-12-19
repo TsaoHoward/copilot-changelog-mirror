@@ -2140,7 +2140,11 @@
         "discovery_title": "AI Scan adds alerts for weak and classical cryptography",
         "discovery_published_at": "2026-12-18T13:37:18.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "AI Scan adds alerts for weak and classical cryptography",
+        "published_at": "2026-12-18T13:37:18.000Z",
+        "publication_path": "/posts/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/"
+      }
     },
     "2026-12-18-gemini-helium-in-github-copilot-75074d94d592": {
       "article_id": "2026-12-18-gemini-helium-in-github-copilot-75074d94d592",
@@ -2151,7 +2155,11 @@
         "discovery_title": "Gemini Helium in GitHub Copilot",
         "discovery_published_at": "2026-12-18T18:58:43.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Gemini Helium in GitHub Copilot",
+        "published_at": "2026-12-18T18:58:43.000Z",
+        "publication_path": "/posts/2026-12-18-gemini-helium-in-github-copilot/"
+      }
     },
     "2026-12-18-github-apps-now-trust-actions-workflows-as-credentials-8e8fbe7ca882": {
       "article_id": "2026-12-18-github-apps-now-trust-actions-workflows-as-credentials-8e8fbe7ca882",
@@ -2162,7 +2170,11 @@
         "discovery_title": "GitHub Apps now trust Actions workflows as credentials",
         "discovery_published_at": "2026-12-18T19:13:01.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "GitHub Apps now trust Actions workflows as credentials",
+        "published_at": "2026-12-18T19:13:01.000Z",
+        "publication_path": "/posts/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/"
+      }
     },
     "2026-12-18-github-copilot-models-deprecated-on-december-18-2026-81d5c3cae86d": {
       "article_id": "2026-12-18-github-copilot-models-deprecated-on-december-18-2026-81d5c3cae86d",
@@ -2173,7 +2185,11 @@
         "discovery_title": "GitHub Copilot models deprecated on December 18, 2026",
         "discovery_published_at": "2026-12-18T19:18:01.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "GitHub Copilot models deprecated on December 18, 2026",
+        "published_at": "2026-12-18T19:18:01.000Z",
+        "publication_path": "/posts/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/"
+      }
     },
     "2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga-7ff01e4a273d": {
       "article_id": "2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga-7ff01e4a273d",
@@ -2184,7 +2200,11 @@
         "discovery_title": "Separate policy for Copilot in GitHub Mobile",
         "discovery_published_at": "2026-12-18T13:32:36.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Separate policy for Copilot in GitHub Mobile",
+        "published_at": "2026-12-18T13:32:36.000Z",
+        "publication_path": "/posts/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/"
+      }
     }
   }
 }
