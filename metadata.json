@@ -2075,8 +2075,8 @@
       "article_id": "2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server-5537dc015911",
       "source_url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
       "capture": {
-        "snapshot_sha256": "9e25da317656ab76001bb3d2fff5520fb531d156b5fd1576498b10c29a62942c",
-        "observed_at": "2026-12-19T01:15:46.852Z",
+        "snapshot_sha256": "238bb378c18f9f466d7bc264b841ff1bcb7e8d8c189340b190012abe7d1286d2",
+        "observed_at": "2026-12-21T11:45:14.201Z",
         "discovery_title": "List GitHub Code Quality findings with the GitHub MCP server",
         "discovery_published_at": "2026-12-17T21:38:38.000Z"
       },
@@ -2135,8 +2135,8 @@
       "article_id": "2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ-35182766d781",
       "source_url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
       "capture": {
-        "snapshot_sha256": "5ade2c5dbb7ceea716120c18fd784ed316d32debadced13f2b23d0c344b9363d",
-        "observed_at": "2026-12-19T01:15:47.031Z",
+        "snapshot_sha256": "787ea710b980d75eed492553edd100cc18ac0760b23f3c67ac4bbd0c104b5640",
+        "observed_at": "2026-12-21T11:45:14.363Z",
         "discovery_title": "AI Scan adds alerts for weak and classical cryptography",
         "discovery_published_at": "2026-12-18T13:37:18.000Z"
       },
@@ -2205,6 +2205,17 @@
         "published_at": "2026-12-18T13:32:36.000Z",
         "publication_path": "/posts/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/"
       }
+    },
+    "2026-12-21-new-webhook-event-for-sarif-processing-completion-54dbed3434b0": {
+      "article_id": "2026-12-21-new-webhook-event-for-sarif-processing-completion-54dbed3434b0",
+      "source_url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
+      "capture": {
+        "snapshot_sha256": "afd0e3ea145be893e3086d378fa032a3305cfa2db1dfe17eed1045d2958a5652",
+        "observed_at": "2026-12-21T11:45:14.510Z",
+        "discovery_title": "Code scanning webhook for completed SARIF uploads",
+        "discovery_published_at": "2026-12-21T08:46:08.000Z"
+      },
+      "canonical": null
     }
   }
 }
