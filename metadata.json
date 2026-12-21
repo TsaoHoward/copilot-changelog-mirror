@@ -2215,7 +2215,11 @@
         "discovery_title": "Code scanning webhook for completed SARIF uploads",
         "discovery_published_at": "2026-12-21T08:46:08.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Code scanning webhook for completed SARIF uploads",
+        "published_at": "2026-12-21T08:46:08.000Z",
+        "publication_path": "/posts/2026-12-21-new-webhook-event-for-sarif-processing-completion/"
+      }
     }
   }
 }
