@@ -2215,7 +2215,11 @@
         "discovery_title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
         "discovery_published_at": "2026-12-21T22:00:36.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+        "published_at": "2026-12-21T22:00:36.000Z",
+        "publication_path": "/posts/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/"
+      }
     },
     "2026-12-21-email-notification-fixes-on-github-com-650244d1ea43": {
       "article_id": "2026-12-21-email-notification-fixes-on-github-com-650244d1ea43",
@@ -2226,7 +2230,11 @@
         "discovery_title": "Email notification fixes on github.com",
         "discovery_published_at": "2026-12-21T22:29:48.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Email notification fixes on github.com",
+        "published_at": "2026-12-21T22:29:48.000Z",
+        "publication_path": "/posts/2026-12-21-email-notification-fixes-on-github-com/"
+      }
     },
     "2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot-73c4a70be09a": {
       "article_id": "2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot-73c4a70be09a",
@@ -2237,7 +2245,11 @@
         "discovery_title": "GPT-Ada is now in private preview for GitHub Copilot",
         "discovery_published_at": "2026-12-21T14:43:59.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "GPT-Ada is now in private preview for GitHub Copilot",
+        "published_at": "2026-12-21T14:43:59.000Z",
+        "publication_path": "/posts/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/"
+      }
     },
     "2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status-12be8caadfda": {
       "article_id": "2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status-12be8caadfda",
@@ -2248,7 +2260,11 @@
         "discovery_title": "Issue timeline preview on by default and draft issue status",
         "discovery_published_at": "2026-12-21T18:07:50.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Issue timeline preview on by default and draft issue status",
+        "published_at": "2026-12-21T18:07:50.000Z",
+        "publication_path": "/posts/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/"
+      }
     },
     "2026-12-21-new-webhook-event-for-sarif-processing-completion-54dbed3434b0": {
       "article_id": "2026-12-21-new-webhook-event-for-sarif-processing-completion-54dbed3434b0",
