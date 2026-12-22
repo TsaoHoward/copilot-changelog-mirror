@@ -2150,8 +2150,8 @@
       "article_id": "2026-12-18-gemini-helium-in-github-copilot-75074d94d592",
       "source_url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
       "capture": {
-        "snapshot_sha256": "8ed4d0158e85ad354a4f78d177b6808bf3823e0c1fbdc83804ecaeb679aee35f",
-        "observed_at": "2026-12-19T01:15:47.048Z",
+        "snapshot_sha256": "19a1e19b4921f9b3c5fb21f075c0754c955df7a7c6c6ed521766b6e017837349",
+        "observed_at": "2026-12-22T03:19:13.373Z",
         "discovery_title": "Gemini Helium in GitHub Copilot",
         "discovery_published_at": "2026-12-18T18:58:43.000Z"
       },
@@ -2180,8 +2180,8 @@
       "article_id": "2026-12-18-github-copilot-models-deprecated-on-december-18-2026-81d5c3cae86d",
       "source_url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
       "capture": {
-        "snapshot_sha256": "610f51de905b752f548c4b43f1bf45acc2989005e48180a5a7a7030151abb18d",
-        "observed_at": "2026-12-19T01:15:47.081Z",
+        "snapshot_sha256": "9fef3b89152d9133bb40c72c5638d6e9e9650a226fd2afa643eb47c5450f48a7",
+        "observed_at": "2026-12-22T03:19:13.404Z",
         "discovery_title": "GitHub Copilot models deprecated on December 18, 2026",
         "discovery_published_at": "2026-12-18T19:18:01.000Z"
       },
@@ -2195,8 +2195,8 @@
       "article_id": "2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga-7ff01e4a273d",
       "source_url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
       "capture": {
-        "snapshot_sha256": "f5c30c2f09a37a322d6c3d961b505db0a2f4a2d7c88c352bb3fa7841c3512bb8",
-        "observed_at": "2026-12-19T01:15:47.093Z",
+        "snapshot_sha256": "7dd427a1dc0b1c77db994b2602eb66fc0e47cf28dbb8817015cbc5838839b1a3",
+        "observed_at": "2026-12-22T03:19:13.427Z",
         "discovery_title": "Separate policy for Copilot in GitHub Mobile",
         "discovery_published_at": "2026-12-18T13:32:36.000Z"
       },
@@ -2205,6 +2205,50 @@
         "published_at": "2026-12-18T13:32:36.000Z",
         "publication_path": "/posts/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/"
       }
+    },
+    "2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot-f210ac39a3d1": {
+      "article_id": "2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot-f210ac39a3d1",
+      "source_url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+      "capture": {
+        "snapshot_sha256": "f7bb61ea340f2c35f75730d2dd26a8906261b247548534e22a1c3b440f88871e",
+        "observed_at": "2026-12-22T03:19:13.440Z",
+        "discovery_title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+        "discovery_published_at": "2026-12-21T22:00:36.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-21-email-notification-fixes-on-github-com-650244d1ea43": {
+      "article_id": "2026-12-21-email-notification-fixes-on-github-com-650244d1ea43",
+      "source_url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/",
+      "capture": {
+        "snapshot_sha256": "e51f765ff6453258ca28b3c9fa92c0c7908ce338bed7078da29c73faeae56dae",
+        "observed_at": "2026-12-22T03:19:13.457Z",
+        "discovery_title": "Email notification fixes on github.com",
+        "discovery_published_at": "2026-12-21T22:29:48.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot-73c4a70be09a": {
+      "article_id": "2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot-73c4a70be09a",
+      "source_url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+      "capture": {
+        "snapshot_sha256": "ea37a9f7f9336d799742089ee066530b819708aa195d4ba925b63334c6ce84d3",
+        "observed_at": "2026-12-22T03:19:13.469Z",
+        "discovery_title": "GPT-Ada is now in private preview for GitHub Copilot",
+        "discovery_published_at": "2026-12-21T14:43:59.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status-12be8caadfda": {
+      "article_id": "2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status-12be8caadfda",
+      "source_url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/",
+      "capture": {
+        "snapshot_sha256": "c67cffb5256130c9d9785648fc88f2fa3b0f33ab4bfb1e08bd9a979e9757659f",
+        "observed_at": "2026-12-22T03:19:13.482Z",
+        "discovery_title": "Issue timeline preview on by default and draft issue status",
+        "discovery_published_at": "2026-12-21T18:07:50.000Z"
+      },
+      "canonical": null
     },
     "2026-12-21-new-webhook-event-for-sarif-processing-completion-54dbed3434b0": {
       "article_id": "2026-12-21-new-webhook-event-for-sarif-processing-completion-54dbed3434b0",
