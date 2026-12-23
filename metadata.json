@@ -2270,8 +2270,8 @@
       "article_id": "2026-12-21-new-webhook-event-for-sarif-processing-completion-54dbed3434b0",
       "source_url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
       "capture": {
-        "snapshot_sha256": "afd0e3ea145be893e3086d378fa032a3305cfa2db1dfe17eed1045d2958a5652",
-        "observed_at": "2026-12-21T11:45:14.510Z",
+        "snapshot_sha256": "dcb6fd6b1f3a2d6a960d6b79d3a20ce48961207d867b6b521184c117c13b402f",
+        "observed_at": "2026-12-23T02:16:07.947Z",
         "discovery_title": "Code scanning webhook for completed SARIF uploads",
         "discovery_published_at": "2026-12-21T08:46:08.000Z"
       },
@@ -2280,6 +2280,28 @@
         "published_at": "2026-12-21T08:46:08.000Z",
         "publication_path": "/posts/2026-12-21-new-webhook-event-for-sarif-processing-completion/"
       }
+    },
+    "2026-12-22-public-monitoring-adds-alerts-for-generic-patterns-996f6827bf6d": {
+      "article_id": "2026-12-22-public-monitoring-adds-alerts-for-generic-patterns-996f6827bf6d",
+      "source_url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/",
+      "capture": {
+        "snapshot_sha256": "9ec15b0e4ac3a47e1df33f63aa6ea180d8a64b09cee0e22567413bca8fab72ba",
+        "observed_at": "2026-12-23T02:16:07.957Z",
+        "discovery_title": "Public monitoring adds alerts for generic patterns",
+        "discovery_published_at": "2026-12-22T17:03:34.000Z"
+      },
+      "canonical": null
+    },
+    "2026-12-22-secret-scanning-adds-a-detector-for-confluent-95a94cb2704f": {
+      "article_id": "2026-12-22-secret-scanning-adds-a-detector-for-confluent-95a94cb2704f",
+      "source_url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/",
+      "capture": {
+        "snapshot_sha256": "f94830cd6ec997de35a5c9a0114e2e521dd25b254c5e58f0ef552fbccdd119ea",
+        "observed_at": "2026-12-23T02:16:07.973Z",
+        "discovery_title": "Secret scanning adds a detector for Confluent",
+        "discovery_published_at": "2026-12-22T17:07:53.000Z"
+      },
+      "canonical": null
     }
   }
 }
