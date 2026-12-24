@@ -2320,7 +2320,11 @@
         "discovery_title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
         "discovery_published_at": "2026-12-23T18:35:45.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
+        "published_at": "2026-12-23T18:35:45.000Z",
+        "publication_path": "/posts/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/"
+      }
     }
   }
 }
