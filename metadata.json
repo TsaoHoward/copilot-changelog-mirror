@@ -2270,8 +2270,8 @@
       "article_id": "2026-12-21-new-webhook-event-for-sarif-processing-completion-54dbed3434b0",
       "source_url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
       "capture": {
-        "snapshot_sha256": "dcb6fd6b1f3a2d6a960d6b79d3a20ce48961207d867b6b521184c117c13b402f",
-        "observed_at": "2026-12-23T02:16:07.947Z",
+        "snapshot_sha256": "49ce121cdb9010cf805b2781c6928db6832bbce0cd18e273cafc93a885ec2426",
+        "observed_at": "2026-12-24T02:35:20.699Z",
         "discovery_title": "Code scanning webhook for completed SARIF uploads",
         "discovery_published_at": "2026-12-21T08:46:08.000Z"
       },
@@ -2285,8 +2285,8 @@
       "article_id": "2026-12-22-public-monitoring-adds-alerts-for-generic-patterns-996f6827bf6d",
       "source_url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/",
       "capture": {
-        "snapshot_sha256": "9ec15b0e4ac3a47e1df33f63aa6ea180d8a64b09cee0e22567413bca8fab72ba",
-        "observed_at": "2026-12-23T02:16:07.957Z",
+        "snapshot_sha256": "677fc4b30204ab9f0fce8ccdb79611ccf266c7a8e0fd68fe8e92b9f40aff2b51",
+        "observed_at": "2026-12-24T02:35:20.795Z",
         "discovery_title": "Public monitoring adds alerts for generic patterns",
         "discovery_published_at": "2026-12-22T17:03:34.000Z"
       },
@@ -2300,8 +2300,8 @@
       "article_id": "2026-12-22-secret-scanning-adds-a-detector-for-confluent-95a94cb2704f",
       "source_url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/",
       "capture": {
-        "snapshot_sha256": "f94830cd6ec997de35a5c9a0114e2e521dd25b254c5e58f0ef552fbccdd119ea",
-        "observed_at": "2026-12-23T02:16:07.973Z",
+        "snapshot_sha256": "55464ec3962c1dff3936e43df6d3e8d00979acea83d28ef3fe7a06034071b6b2",
+        "observed_at": "2026-12-24T02:35:20.877Z",
         "discovery_title": "Secret scanning adds a detector for Confluent",
         "discovery_published_at": "2026-12-22T17:07:53.000Z"
       },
@@ -2310,6 +2310,17 @@
         "published_at": "2026-12-22T17:07:53.000Z",
         "publication_path": "/posts/2026-12-22-secret-scanning-adds-a-detector-for-confluent/"
       }
+    },
+    "2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors-c20a5f006072": {
+      "article_id": "2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors-c20a5f006072",
+      "source_url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/",
+      "capture": {
+        "snapshot_sha256": "57fc9964a65995e94d7d04abe782fbe8c8386b6d6ea5f69390bbeb8f311672a0",
+        "observed_at": "2026-12-24T02:35:20.954Z",
+        "discovery_title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
+        "discovery_published_at": "2026-12-23T18:35:45.000Z"
+      },
+      "canonical": null
     }
   }
 }
