@@ -2335,7 +2335,11 @@
         "discovery_title": "Automations cron trigger and more in Copilot for JetBrains",
         "discovery_published_at": "2026-12-24T19:35:18.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Automations cron trigger and more in Copilot for JetBrains",
+        "published_at": "2026-12-24T19:35:18.000Z",
+        "publication_path": "/posts/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"
+      }
     }
   }
 }
