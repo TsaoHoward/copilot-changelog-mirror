@@ -2180,8 +2180,8 @@
       "article_id": "2026-12-18-github-copilot-models-deprecated-on-december-18-2026-81d5c3cae86d",
       "source_url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
       "capture": {
-        "snapshot_sha256": "9fef3b89152d9133bb40c72c5638d6e9e9650a226fd2afa643eb47c5450f48a7",
-        "observed_at": "2026-12-22T03:19:13.404Z",
+        "snapshot_sha256": "577d4e09e4302f8d94b8460f5bb7be2e5c4ec6eae248e546ba43c6c7ad9762da",
+        "observed_at": "2026-12-25T02:31:52.282Z",
         "discovery_title": "GitHub Copilot models deprecated on December 18, 2026",
         "discovery_published_at": "2026-12-18T19:18:01.000Z"
       },
@@ -2210,8 +2210,8 @@
       "article_id": "2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot-f210ac39a3d1",
       "source_url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
       "capture": {
-        "snapshot_sha256": "f7bb61ea340f2c35f75730d2dd26a8906261b247548534e22a1c3b440f88871e",
-        "observed_at": "2026-12-22T03:19:13.440Z",
+        "snapshot_sha256": "07e6c95263409615027ef73a19c38f07003a4a8ccdf686eafffda098186a1d70",
+        "observed_at": "2026-12-25T02:31:52.296Z",
         "discovery_title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
         "discovery_published_at": "2026-12-21T22:00:36.000Z"
       },
@@ -2240,8 +2240,8 @@
       "article_id": "2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot-73c4a70be09a",
       "source_url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
       "capture": {
-        "snapshot_sha256": "ea37a9f7f9336d799742089ee066530b819708aa195d4ba925b63334c6ce84d3",
-        "observed_at": "2026-12-22T03:19:13.469Z",
+        "snapshot_sha256": "75efeac5ac171ed9dd28d6501f70215adfed06b6738fc7c6be95ff8609b29907",
+        "observed_at": "2026-12-25T02:31:52.327Z",
         "discovery_title": "GPT-Ada is now in private preview for GitHub Copilot",
         "discovery_published_at": "2026-12-21T14:43:59.000Z"
       },
@@ -2325,6 +2325,17 @@
         "published_at": "2026-12-23T18:35:45.000Z",
         "publication_path": "/posts/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/"
       }
+    },
+    "2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains-9e2b77cc67b9": {
+      "article_id": "2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains-9e2b77cc67b9",
+      "source_url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+      "capture": {
+        "snapshot_sha256": "854182ce2107de7cf24def267ebe44624be07a46fa387cf62a3f871a2da1d740",
+        "observed_at": "2026-12-25T02:31:52.421Z",
+        "discovery_title": "Automations cron trigger and more in Copilot for JetBrains",
+        "discovery_published_at": "2026-12-24T19:35:18.000Z"
+      },
+      "canonical": null
     }
   }
 }
