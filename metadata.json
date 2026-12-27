@@ -2270,8 +2270,8 @@
       "article_id": "2026-12-21-new-webhook-event-for-sarif-processing-completion-54dbed3434b0",
       "source_url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
       "capture": {
-        "snapshot_sha256": "49ce121cdb9010cf805b2781c6928db6832bbce0cd18e273cafc93a885ec2426",
-        "observed_at": "2026-12-24T02:35:20.699Z",
+        "snapshot_sha256": "8c97708cc13b7f6635b2e193aab8fe704f143b8efd587a0d0b5824ccab71503f",
+        "observed_at": "2026-12-27T01:28:58.250Z",
         "discovery_title": "Code scanning webhook for completed SARIF uploads",
         "discovery_published_at": "2026-12-21T08:46:08.000Z"
       },
@@ -2285,8 +2285,8 @@
       "article_id": "2026-12-22-public-monitoring-adds-alerts-for-generic-patterns-996f6827bf6d",
       "source_url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/",
       "capture": {
-        "snapshot_sha256": "677fc4b30204ab9f0fce8ccdb79611ccf266c7a8e0fd68fe8e92b9f40aff2b51",
-        "observed_at": "2026-12-24T02:35:20.795Z",
+        "snapshot_sha256": "951e6f01e15814ce8a5d1918af4dce64bde248fe6ea90388e900399e2f68444b",
+        "observed_at": "2026-12-27T01:28:58.335Z",
         "discovery_title": "Public monitoring adds alerts for generic patterns",
         "discovery_published_at": "2026-12-22T17:03:34.000Z"
       },
@@ -2300,8 +2300,8 @@
       "article_id": "2026-12-22-secret-scanning-adds-a-detector-for-confluent-95a94cb2704f",
       "source_url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/",
       "capture": {
-        "snapshot_sha256": "55464ec3962c1dff3936e43df6d3e8d00979acea83d28ef3fe7a06034071b6b2",
-        "observed_at": "2026-12-24T02:35:20.877Z",
+        "snapshot_sha256": "d612f1346494aa05853a60ae71dc35bb3b4407665c9a471b77abb1bad99e1dd3",
+        "observed_at": "2026-12-27T01:28:58.425Z",
         "discovery_title": "Secret scanning adds a detector for Confluent",
         "discovery_published_at": "2026-12-22T17:07:53.000Z"
       },
@@ -2315,8 +2315,8 @@
       "article_id": "2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors-c20a5f006072",
       "source_url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/",
       "capture": {
-        "snapshot_sha256": "57fc9964a65995e94d7d04abe782fbe8c8386b6d6ea5f69390bbeb8f311672a0",
-        "observed_at": "2026-12-24T02:35:20.954Z",
+        "snapshot_sha256": "13ee7e0fe6f4317db05fc2f56aaac55db97cb0638ea2fc4c2685ba6dff3f7583",
+        "observed_at": "2026-12-27T01:28:58.566Z",
         "discovery_title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
         "discovery_published_at": "2026-12-23T18:35:45.000Z"
       },
@@ -2340,6 +2340,17 @@
         "published_at": "2026-12-24T19:35:18.000Z",
         "publication_path": "/posts/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"
       }
+    },
+    "2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors-f7c9cba024cc": {
+      "article_id": "2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors-f7c9cba024cc",
+      "source_url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+      "capture": {
+        "snapshot_sha256": "b240aeb40bbbf197eac58b74b5e787e384b469e10b3407969810072aab2eab91",
+        "observed_at": "2026-12-27T01:28:58.735Z",
+        "discovery_title": "Secret scanning adds Anthropic and Baseten detectors",
+        "discovery_published_at": "2026-12-26T20:43:11.000Z"
+      },
+      "canonical": null
     }
   }
 }
