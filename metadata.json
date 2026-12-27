@@ -2350,7 +2350,11 @@
         "discovery_title": "Secret scanning adds Anthropic and Baseten detectors",
         "discovery_published_at": "2026-12-26T20:43:11.000Z"
       },
-      "canonical": null
+      "canonical": {
+        "title": "Secret scanning adds Anthropic and Baseten detectors",
+        "published_at": "2026-12-26T20:43:11.000Z",
+        "publication_path": "/posts/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/"
+      }
     }
   }
 }
