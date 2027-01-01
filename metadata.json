@@ -2210,8 +2210,8 @@
       "article_id": "2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot-f210ac39a3d1",
       "source_url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
       "capture": {
-        "snapshot_sha256": "07e6c95263409615027ef73a19c38f07003a4a8ccdf686eafffda098186a1d70",
-        "observed_at": "2026-12-25T02:31:52.296Z",
+        "snapshot_sha256": "cfb7b6f3a6857b4bb23d18e4ebee2facf74f6cfa658646ef75b016eea094cf84",
+        "observed_at": "2027-01-01T02:43:05.113Z",
         "discovery_title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
         "discovery_published_at": "2026-12-21T22:00:36.000Z"
       },
@@ -2225,8 +2225,8 @@
       "article_id": "2026-12-21-email-notification-fixes-on-github-com-650244d1ea43",
       "source_url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/",
       "capture": {
-        "snapshot_sha256": "e51f765ff6453258ca28b3c9fa92c0c7908ce338bed7078da29c73faeae56dae",
-        "observed_at": "2026-12-22T03:19:13.457Z",
+        "snapshot_sha256": "08dcb8596acbdff971a2e210ec1765d2dd39e5c924a70df2061b617384b61190",
+        "observed_at": "2027-01-01T02:43:05.191Z",
         "discovery_title": "Email notification fixes on github.com",
         "discovery_published_at": "2026-12-21T22:29:48.000Z"
       },
@@ -2240,8 +2240,8 @@
       "article_id": "2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot-73c4a70be09a",
       "source_url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
       "capture": {
-        "snapshot_sha256": "75efeac5ac171ed9dd28d6501f70215adfed06b6738fc7c6be95ff8609b29907",
-        "observed_at": "2026-12-25T02:31:52.327Z",
+        "snapshot_sha256": "c05df352f7137b577c44bd1ca31cf85bf6051e5c996959a10ab3429282f618ed",
+        "observed_at": "2027-01-01T02:43:05.274Z",
         "discovery_title": "GPT-Ada is now in private preview for GitHub Copilot",
         "discovery_published_at": "2026-12-21T14:43:59.000Z"
       },
@@ -2255,8 +2255,8 @@
       "article_id": "2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status-12be8caadfda",
       "source_url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/",
       "capture": {
-        "snapshot_sha256": "c67cffb5256130c9d9785648fc88f2fa3b0f33ab4bfb1e08bd9a979e9757659f",
-        "observed_at": "2026-12-22T03:19:13.482Z",
+        "snapshot_sha256": "3a4249a95cee5ec64867e1fa7dedff107f0ff30613580fa94fe6a498ddffff84",
+        "observed_at": "2027-01-01T02:43:05.352Z",
         "discovery_title": "Issue timeline preview on by default and draft issue status",
         "discovery_published_at": "2026-12-21T18:07:50.000Z"
       },
@@ -2270,8 +2270,8 @@
       "article_id": "2026-12-21-new-webhook-event-for-sarif-processing-completion-54dbed3434b0",
       "source_url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
       "capture": {
-        "snapshot_sha256": "8c97708cc13b7f6635b2e193aab8fe704f143b8efd587a0d0b5824ccab71503f",
-        "observed_at": "2026-12-27T01:28:58.250Z",
+        "snapshot_sha256": "b1d4b85278e481f033e15b68f73fdc18c1b151e38c8ece27b1ce4b3dcbd8b4e7",
+        "observed_at": "2027-01-01T02:43:05.428Z",
         "discovery_title": "Code scanning webhook for completed SARIF uploads",
         "discovery_published_at": "2026-12-21T08:46:08.000Z"
       },
@@ -2285,8 +2285,8 @@
       "article_id": "2026-12-22-public-monitoring-adds-alerts-for-generic-patterns-996f6827bf6d",
       "source_url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/",
       "capture": {
-        "snapshot_sha256": "951e6f01e15814ce8a5d1918af4dce64bde248fe6ea90388e900399e2f68444b",
-        "observed_at": "2026-12-27T01:28:58.335Z",
+        "snapshot_sha256": "8ac7defbd14182a73bcf64184e793667a152a35b0d23e48f36bea7082039632e",
+        "observed_at": "2027-01-01T02:43:05.506Z",
         "discovery_title": "Public monitoring adds alerts for generic patterns",
         "discovery_published_at": "2026-12-22T17:03:34.000Z"
       },
@@ -2300,8 +2300,8 @@
       "article_id": "2026-12-22-secret-scanning-adds-a-detector-for-confluent-95a94cb2704f",
       "source_url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/",
       "capture": {
-        "snapshot_sha256": "d612f1346494aa05853a60ae71dc35bb3b4407665c9a471b77abb1bad99e1dd3",
-        "observed_at": "2026-12-27T01:28:58.425Z",
+        "snapshot_sha256": "5945edc9f72f93719608284bf5b9ed335e6e8b0a0bcec6f673aeaaae999ab917",
+        "observed_at": "2027-01-01T02:43:05.588Z",
         "discovery_title": "Secret scanning adds a detector for Confluent",
         "discovery_published_at": "2026-12-22T17:07:53.000Z"
       },
@@ -2315,8 +2315,8 @@
       "article_id": "2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors-c20a5f006072",
       "source_url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/",
       "capture": {
-        "snapshot_sha256": "13ee7e0fe6f4317db05fc2f56aaac55db97cb0638ea2fc4c2685ba6dff3f7583",
-        "observed_at": "2026-12-27T01:28:58.566Z",
+        "snapshot_sha256": "b25ea67fe0b395bd7b82a337cbb92b9d58796e56f2212dacfbd30da6b70dd5a8",
+        "observed_at": "2027-01-01T02:43:05.665Z",
         "discovery_title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
         "discovery_published_at": "2026-12-23T18:35:45.000Z"
       },
@@ -2330,8 +2330,8 @@
       "article_id": "2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains-9e2b77cc67b9",
       "source_url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
       "capture": {
-        "snapshot_sha256": "854182ce2107de7cf24def267ebe44624be07a46fa387cf62a3f871a2da1d740",
-        "observed_at": "2026-12-25T02:31:52.421Z",
+        "snapshot_sha256": "2a8328e431bbdff1110fc755e2f5aa5c3e2c2dab96ddc87e329dd540291b508f",
+        "observed_at": "2027-01-01T02:43:05.681Z",
         "discovery_title": "Automations cron trigger and more in Copilot for JetBrains",
         "discovery_published_at": "2026-12-24T19:35:18.000Z"
       },
@@ -2345,8 +2345,8 @@
       "article_id": "2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors-f7c9cba024cc",
       "source_url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
       "capture": {
-        "snapshot_sha256": "b240aeb40bbbf197eac58b74b5e787e384b469e10b3407969810072aab2eab91",
-        "observed_at": "2026-12-27T01:28:58.735Z",
+        "snapshot_sha256": "6da1f891c59516807308f40a9b6e4326e085e885e87a5bd8090e61ef72079094",
+        "observed_at": "2027-01-01T02:43:05.756Z",
         "discovery_title": "Secret scanning adds Anthropic and Baseten detectors",
         "discovery_published_at": "2026-12-26T20:43:11.000Z"
       },
